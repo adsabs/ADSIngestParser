@@ -5,148 +5,27 @@
         {
           "affPubID": [
             {
-              "affID": "grid.256896.6",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0001 0395 8562",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "Hefei University of Technology, Hefei, China"
-        }
-      ],
-      "name": {
-        "given_name": "Wei",
-        "surname": "Jia"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "grid.79703.3a",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "https://ror.org/0530pts50",
+              "affID": "https://ror.org/008fyn775",
               "affIDType": "ROR"
             },
             {
-              "affID": "0000 0004 1764 3838",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "South China University of Technology, Guangzhou, China"
-        }
-      ],
-      "name": {
-        "given_name": "Wenxiong",
-        "surname": "Kang"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/01xt2dr21",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.411510.0",
+              "affID": "grid.7005.2",
               "affIDType": "GRID"
             },
             {
-              "affID": "0000 0000 9030 231X",
+              "affID": "0000 0000 9805 3178",
               "affIDType": "ISNI"
             }
           ],
-          "affPubRaw": "China University of Mining and Technology, Xuzhou, China"
-        }
-      ],
-      "name": {
-        "given_name": "Zaiyu",
-        "surname": "Pan"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/0207yh398",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.27255.37",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0004 1761 1174",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "Shandong University, Jinan, China"
-        }
-      ],
-      "name": {
-        "given_name": "Xianye",
-        "surname": "Ben"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/01xt2dr21",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.411510.0",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0000 9030 231X",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "China University of Mining and Technology, Xuzhou, China"
-        }
-      ],
-      "name": {
-        "given_name": "Zhengfu",
-        "surname": "Bian"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/049tv2d57",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.263817.9",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0004 1773 1790",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "Southern University of Science and Technology, Shenzhen, China"
+          "affPubRaw": "Wroc\u0142aw University of Science and Technology, Wroc\u0142aw, Poland"
         }
       ],
       "attrib": {
-        "orcid": "0000-0002-5213-5877"
+        "orcid": "0000-0002-3247-2948"
       },
       "name": {
-        "given_name": "Shiqi",
-        "surname": "Yu"
+        "given_name": "Ngoc Thanh",
+        "surname": "Nguyen"
       }
     },
     {
@@ -154,24 +33,27 @@
         {
           "affPubID": [
             {
-              "affID": "https://ror.org/034t30j35",
+              "affID": "https://ror.org/04f9apy08",
               "affIDType": "ROR"
             },
             {
-              "affID": "grid.9227.e",
+              "affID": "grid.444800.c",
               "affIDType": "GRID"
             },
             {
-              "affID": "0000 0001 1957 3309",
+              "affID": "0000 0000 9772 7011",
               "affIDType": "ISNI"
             }
           ],
-          "affPubRaw": "Chinese Academy of Sciences, Beijing, China"
+          "affPubRaw": "Advanced Institute of Industrial Technology, Tokyo, Japan"
         }
       ],
+      "attrib": {
+        "orcid": "0009-0000-3551-8799"
+      },
       "name": {
-        "given_name": "Zhaofeng",
-        "surname": "He"
+        "given_name": "Tokuro",
+        "surname": "Matsuo"
       }
     },
     {
@@ -179,81 +61,196 @@
         {
           "affPubID": [
             {
-              "affID": "https://ror.org/01xt2dr21",
+              "affID": "https://ror.org/03zmf4s77",
               "affIDType": "ROR"
             },
             {
-              "affID": "grid.411510.0",
+              "affID": "grid.440753.1",
               "affIDType": "GRID"
             },
             {
-              "affID": "0000 0000 9030 231X",
+              "affID": "0000 0004 0644 6185",
               "affIDType": "ISNI"
             }
           ],
-          "affPubRaw": "China University of Mining and Technology, Xuzhou, China"
+          "affPubRaw": "Bina Nusantara University, Jakarta, Indonesia"
         }
       ],
+      "attrib": {
+        "orcid": "0000-0002-5116-5708"
+      },
       "name": {
-        "given_name": "Jun",
-        "surname": "Wang"
+        "given_name": "Ford Lumban",
+        "surname": "Gaol"
+      }
+    },
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/033sm2k57",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.440846.a",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0004 0400 8042",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "Open University of Cyprus, Nicosia, Cyprus"
+        }
+      ],
+      "attrib": {
+        "orcid": "0000-0003-4026-4329"
+      },
+      "name": {
+        "given_name": "Yannis",
+        "surname": "Manolopoulos"
+      }
+    },
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/054dx8336",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.443998.b",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0001 2172 3919",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "Iwate Prefectural University, Takizawa, Japan"
+        }
+      ],
+      "attrib": {
+        "orcid": "0000-0001-5256-210X"
+      },
+      "name": {
+        "given_name": "Hamido",
+        "surname": "Fujita"
+      }
+    },
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/013zjb662",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.412111.6",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0004 0638 9985",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "Department of Computer Science and Information Engineering, National University of Kaohsiung, Kaohsiung, Taiwan"
+        }
+      ],
+      "attrib": {
+        "orcid": "0000-0001-7305-6492"
+      },
+      "name": {
+        "given_name": "Tzung-Pei",
+        "surname": "Hong"
+      }
+    },
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/008fyn775",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.7005.2",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0000 9805 3178",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "Wroc\u0142aw University of Science and Technology, Wroc\u0142aw, Poland"
+        }
+      ],
+      "attrib": {
+        "orcid": "0000-0002-7851-4330"
+      },
+      "name": {
+        "given_name": "Krystian",
+        "surname": "Wojtkiewicz"
       }
     }
   ],
   "comments": [
     {
-      "commentText": "Computer Science; Biometrics; Artificial Intelligence; Image Processing and Computer Vision; Computer Applications; Pattern Recognition; Computer Communication Networks"
+      "commentText": "Computer Science; Artificial Intelligence; Computer Communication Networks; Database Management; Data Mining and Knowledge Discovery; Information Storage and Retrieval; Computer Applications"
     }
   ],
   "copyright": {
-    "statement": "\u00a9 The Editor(s) (if applicable) and The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2023",
+    "statement": "\u00a9 The Editor(s) (if applicable) and The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2025",
     "status": true
   },
   "persistentIDs": [
     {
-      "DOI": "10.1007/978-981-99-8565-4",
+      "DOI": "10.1007/978-981-96-6008-7",
       "ISBN": [
         {
-          "isbnString": "978-981-99-8564-7",
+          "isbnString": "978-981-96-6007-0",
           "pubtype": "ppub"
         },
         {
-          "isbnString": "978-981-99-8565-4",
+          "isbnString": "978-981-96-6008-7",
           "pubtype": "epub"
         }
       ]
     }
   ],
   "pubDate": {
-    "printDate": "2023"
+    "printDate": "2025"
   },
   "publication": {
     "ISSN": [
       {
-        "issnString": "print",
-        "pubtype": "0302-9743"
+        "issnString": "0302-9743",
+        "pubtype": "print"
       },
       {
         "issnString": "electronic",
         "pubtype": "1611-3349"
       }
     ],
-    "pubName": "Biometric Recognition: 17th Chinese Conference, CCBR 2023, Xuzhou, China, December 1\u20133, 2023, Proceedings",
-    "pubYear": "2023",
-    "volumeNum": "14463"
+    "pubName": "Intelligent Information and Database Systems: 17th Asian Conference, ACIIDS 2025, Kitakyushu, Japan, April 23\u201325, 2025, Proceedings, Part I",
+    "pubYear": "2025",
+    "volumeNum": "15683"
   },
   "recordData": {
     "createdTime": "",
     "loadFormat": "Springer",
     "loadLocation": "",
     "loadType": "fromFile",
-    "parsedTime": "2026-11-30T15:54:56.702357Z",
+    "parsedTime": "",
     "recordOrigin": ""
   },
   "subtitle": {
-    "textEnglish": "17th Chinese Conference, CCBR 2023, Xuzhou, China, December 1\u20133, 2023, Proceedings"
+    "textEnglish": "17th Asian Conference, ACIIDS 2025, Kitakyushu, Japan, April 23\u201325, 2025, Proceedings, Part I"
   },
   "title": {
-    "textEnglish": "Biometric Recognition"
+    "textEnglish": "Intelligent Information and Database Systems"
   }
 }
