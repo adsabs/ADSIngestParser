@@ -1,266 +1,144 @@
 {
   "abstract": {
-    "textEnglish": "The modeling of dynamical systems is a pervasive concern for not only describing but also predicting and controlling natural phenomena and engineered systems. Current data-driven approaches often assume prior knowledge of the relevant state variables or result in overparameterized state spaces. Boyuan Chen and his co-authors proposed a neural network model that estimates the degrees of freedom and attempts to discover the state variables of a dynamical system. Despite its innovative approach, this baseline model lacks a connection to the physical principles governing the systems it analyzes, leading to unreliable state variables. This research proposes a method that leverages the physical characteristics of second-order Hamiltonian systems to constrain the baseline model. The proposed model outperforms the baseline model in identifying a minimal set of non-redundant and interpretable state variables."
+    "textEnglish": "Electromagnetic (EM) induction in the Earth by time-varying geomagnetic field variations at different frequencies facilitates to look into different layers of the Earth from surface up to upper mantle depths and beyond using electrical conductivity as a diagnostic parameter. Because of their ability to penetrate to greater depths, long period geomagnetic variations of periods of 1\u00a0day and above act as unique tools to probe the Earth\u2019s interior up to upper/lower mantle depths in the depth range of 200\u20131500\u00a0km. Thus, to provide a deeper insight in to the electrical behaviour of the upper mantle beneath Indian region, geomagnetic Sq, stormtime variations and 27-day variation and its harmonics data have been analyzed to obtain an integrated conductivity-depth profile up to upper mantle depths. The data were recorded at a dense network of 13 observatories situated along the narrow 150\u00b0 geomagnetic longitude band extending from dip equator at the southern tip of India to the northern parts of Russia. Results of the regional deep mantle conductivity interpreted in the light of mantle mineral phase changes and compared with other geophysical parameters are discussed."
   },
   "authors": [
     {
       "affiliation": [
         {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/01tgyzw49",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.4280.e",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0001 2180 6431",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "National University of Singapore, 21 Lower Kent Ridge Road, 119077, Singapore, Singapore"
-        }
-      ],
-      "attrib": {
-        "email": "chavelli@comp.nus.edu.sg"
-      },
-      "name": {
-        "given_name": "F\u00e9lix",
-        "surname": "Chavelli"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/01tgyzw49",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.4280.e",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0001 2180 6431",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "National University of Singapore, 21 Lower Kent Ridge Road, 119077, Singapore, Singapore"
-        }
-      ],
-      "attrib": {
-        "email": "khoozy@comp.nus.edu.sg"
-      },
-      "name": {
-        "given_name": "Zi-Yu",
-        "surname": "Khoo"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/01tgyzw49",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.4280.e",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0001 2180 6431",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "National University of Singapore, 21 Lower Kent Ridge Road, 119077, Singapore, Singapore"
-        },
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/03hjh0h14",
-              "affIDType": "ROR"
-            }
-          ],
-          "affPubRaw": "CNRS@CREATE LTD, 1 Create Way, 138602, Singapore, Singapore"
+          "affPubRaw": "Department of Earth Sciences, Indian Institute of Technology Bombay, 400076, Mumbai, Powai, India"
         }
       ],
       "attrib": {
         "corresp": true,
-        "email": "dawen.wu@cnrsatcreate.sg"
+        "email": "esekhar@iitb.ac.in"
       },
       "name": {
-        "given_name": "Dawen",
-        "surname": "Wu"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/00f44np30",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.452278.e",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0004 0470 8348",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "Singapore Institute of Manufacturing Technology, Agency for Science, Technology and Research (A*STAR), 138634, Singapore, Singapore"
-        }
-      ],
-      "attrib": {
-        "email": "sclow@simtech.a-star.edu.sg"
-      },
-      "name": {
-        "given_name": "Jonathan Sze Choong",
-        "surname": "Low"
-      }
-    },
-    {
-      "affiliation": [
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/01tgyzw49",
-              "affIDType": "ROR"
-            },
-            {
-              "affID": "grid.4280.e",
-              "affIDType": "GRID"
-            },
-            {
-              "affID": "0000 0001 2180 6431",
-              "affIDType": "ISNI"
-            }
-          ],
-          "affPubRaw": "National University of Singapore, 21 Lower Kent Ridge Road, 119077, Singapore, Singapore"
-        },
-        {
-          "affPubID": [
-            {
-              "affID": "https://ror.org/03hjh0h14",
-              "affIDType": "ROR"
-            }
-          ],
-          "affPubRaw": "CNRS@CREATE LTD, 1 Create Way, 138602, Singapore, Singapore"
-        }
-      ],
-      "attrib": {
-        "email": "steph@nus.edu.sg"
-      },
-      "name": {
-        "given_name": "St\u00e9phane",
-        "surname": "Bressan"
+        "given_name": "E.",
+        "surname": "Chandrasekhar"
       }
     }
   ],
   "comments": [
     {
-      "commentText": "Computer Science; Artificial Intelligence; Computer Communication Networks; Database Management; Data Mining and Knowledge Discovery; Information Storage and Retrieval; Computer Applications"
+      "commentText": "Earth Sciences; Geophysics/Geodesy; Geotechnical Engineering & Applied Earth Sciences"
     }
   ],
   "copyright": {
-    "statement": "\u00a9 The Editor(s) (if applicable) and The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2025",
+    "statement": "\u00a9 Springer Science+Business Media B.V. 2011",
     "status": true
   },
   "keywords": [
     {
-      "keyString": "Knowledge Discovery"
+      "keyString": "Magnetic Storm"
     },
     {
-      "keyString": "Multimedia Information Extraction"
+      "keyString": "Geomagnetic Storm"
     },
     {
-      "keyString": "Video Information Retrieval"
+      "keyString": "Indian Region"
     },
     {
-      "keyString": "Dynamical System"
+      "keyString": "Depth Estimate"
     },
     {
-      "keyString": "Intrinsic Dimensionality"
-    },
-    {
-      "keyString": "Physics-Informed Machine Learning"
+      "keyString": "Pannonian Basin"
     }
   ],
   "pagination": {
-    "firstPage": "3",
-    "lastPage": "15",
-    "pageRange": "3-15"
+    "firstPage": "31",
+    "lastPage": "42",
+    "pageRange": "31-42"
   },
   "persistentIDs": [
     {
-      "DOI": "10.1007/978-981-96-6008-7_1",
+      "DOI": "10.1007/978-94-007-0323-0_3",
       "ISBN": [
         {
-          "isbnString": "978-981-96-6007-0",
+          "isbnString": "978-94-007-0322-3",
           "pubtype": "ppub"
         },
         {
-          "isbnString": "978-981-96-6008-7",
+          "isbnString": "978-94-007-0323-0",
           "pubtype": "epub"
         }
       ]
     }
   ],
   "pubDate": {
-    "printDate": "2025"
+    "printDate": "2011"
   },
   "publication": {
-    "ISSN": [
-      {
-        "issnString": "print",
-        "pubtype": "0302-9743"
-      },
-      {
-        "issnString": "electronic",
-        "pubtype": "1611-3349"
-      }
-    ],
-    "pubName": "Intelligent Information and Database Systems: 17th Asian Conference, ACIIDS 2025, Kitakyushu, Japan, April 23-25, 2025, Proceedings, Part I",
-    "pubYear": "2025",
-    "volumeNum": "15683"
+    "pubName": "The Earth's Magnetic Interior",
+    "pubYear": "2011",
+    "volumeNum": "1"
   },
   "recordData": {
     "createdTime": "",
     "loadFormat": "Springer",
     "loadLocation": "",
     "loadType": "fromFile",
-    "parsedTime": "2026-11-30T15:20:06.036886Z",
+    "parsedTime": "2026-11-30T16:10:53.915454Z",
     "recordOrigin": ""
   },
   "references": [
-    "<ref id=\"CR1\"><label>1.</label><mixed-citation publication-type=\"other\">Asperti, A.: Sparsity in variational autoencoders. arXiv e-prints <ext-link ext-link-type=\"uri\" xlink:href=\"http://arxiv.org/abs/1812.07238\">arXiv:1812.07238</ext-link> (2018)</mixed-citation></ref>",
-    "<ref id=\"CR2\"><label>2.</label><mixed-citation publication-type=\"book\"><person-group person-group-type=\"author\"><name><surname>Bellman</surname><given-names>RE</given-names></name></person-group><source>Adaptive Control Processes : A Guided Tour</source><year>1961</year><publisher-loc>Princeton</publisher-loc><publisher-name>Princeton University Press</publisher-name><pub-id pub-id-type=\"doi\">10.1515/9781400874668</pub-id></mixed-citation></ref>",
-    "<ref id=\"CR3\"><label>3.</label><mixed-citation publication-type=\"other\">Bertalan, T., Dietrich, F., Mezi\u0107, I., Kevrekidis, I.G.: On learning Hamiltonian systems from data. Chaos: Interdisc. J. Nonlinear Sci. <bold>29</bold>(12), 121107 (2019)</mixed-citation></ref>",
-    "<ref id=\"CR4\"><label>4.</label><mixed-citation publication-type=\"book\"><person-group person-group-type=\"author\"><name><surname>Chavelli</surname><given-names>F</given-names></name><name><surname>Zi-Yu</surname><given-names>K</given-names></name><name><surname>Low</surname><given-names>J</given-names></name><name><surname>Bressan</surname><given-names>S</given-names></name></person-group><person-group person-group-type=\"editor\"><name><surname>Strauss</surname><given-names>C</given-names></name><name><surname>Amagasa</surname><given-names>T</given-names></name><name><surname>Kotsis</surname><given-names>G</given-names></name><name><surname>Tjoa</surname><given-names>AM</given-names></name><name><surname>Khalil</surname><given-names>I</given-names></name></person-group><article-title xml:lang=\"en\">Assessing the effectiveness of intrinsic dimension estimators for uncovering the phase space dimensionality of dynamical systems from state observations</article-title><source>Database and Expert Systems Applications</source><year>2023</year><publisher-loc>Cham</publisher-loc><publisher-name>Springer</publisher-name><fpage>259</fpage><lpage>265</lpage><pub-id pub-id-type=\"doi\">10.1007/978-3-031-39847-6_18</pub-id></mixed-citation></ref>",
-    "<ref id=\"CR5\"><label>5.</label><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chen</surname><given-names>B</given-names></name><name><surname>Huang</surname><given-names>K</given-names></name><name><surname>Raghupathi</surname><given-names>S</given-names></name><name><surname>Chandratreya</surname><given-names>I</given-names></name><name><surname>Du</surname><given-names>Q</given-names></name><name><surname>Lipson</surname><given-names>H</given-names></name></person-group><article-title xml:lang=\"en\">Automated discovery of fundamental variables hidden in experimental data</article-title><source>Nat. Comput. Sci.</source><year>2022</year><volume>2</volume><fpage>433</fpage><lpage>442</lpage><pub-id pub-id-type=\"doi\">10.1038/s43588-022-00281-6</pub-id></mixed-citation></ref>",
-    "<ref id=\"CR6\"><label>6.</label><mixed-citation publication-type=\"other\">Gao, L.M., Kutz, J.N.: Bayesian autoencoders for data-driven discovery of coordinates, governing equations and fundamental constants (2022)</mixed-citation></ref>",
-    "<ref id=\"CR7\"><label>7.</label><mixed-citation publication-type=\"other\">Gao, Z., Tan, C., Wu, L., Li, S.Z.: SimVP: simpler yet better video prediction. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 3170\u20133180 (2022)</mixed-citation></ref>",
-    "<ref id=\"CR8\"><label>8.</label><mixed-citation publication-type=\"other\">Ginsberg, J.: Engineering Dynamics, vol. 10, pp. 397\u2013400. Cambridge University Press (2008)</mixed-citation></ref>",
-    "<ref id=\"CR9\"><label>9.</label><mixed-citation publication-type=\"other\">Goodfellow, I.J., Bengio, Y., Courville, A.: Deep Learning. MIT Press, Cambridge (2016). <ext-link ext-link-type=\"uri\" xlink:href=\"http://www.deeplearningbook.org\">http://www.deeplearningbook.org</ext-link></mixed-citation></ref>",
-    "<ref id=\"CR10\"><label>10.</label><mixed-citation publication-type=\"other\">Greydanus, S., Dzamba, M., Yosinski, J.: Hamiltonian neural networks. In: Wallach, H., Larochelle, H., Beygelzimer, A., d\u2019 Alch\u00e9-Buc, F., Fox, E., Garnett, R. (eds.) Advances in Neural Information Processing Systems, vol. 32. Curran Associates, Inc. (2019)</mixed-citation></ref>",
-    "<ref id=\"CR11\"><label>11.</label><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Karniadakis</surname><given-names>GE</given-names></name><name><surname>Kevrekidis</surname><given-names>IG</given-names></name><name><surname>Lu</surname><given-names>L</given-names></name><name><surname>Perdikaris</surname><given-names>P</given-names></name><name><surname>Wang</surname><given-names>S</given-names></name><name><surname>Yang</surname><given-names>L</given-names></name></person-group><article-title xml:lang=\"en\">Physics-informed machine learning</article-title><source>Nat. Rev. Phys.</source><year>2021</year><volume>3</volume><issue>6</issue><fpage>422</fpage><lpage>440</lpage><pub-id pub-id-type=\"doi\">10.1038/s42254-021-00314-5</pub-id></mixed-citation></ref>",
-    "<ref id=\"CR12\"><label>12.</label><mixed-citation publication-type=\"other\">Khoo, Z.Y., Wu, D., Low, J.S.C., Bressan, S.: Separable Hamiltonian neural networks. Phys. Rev. E <bold>110</bold>, 044205 (2024). <ext-link ext-link-type=\"doi\" xlink:href=\"10.1103/PhysRevE.110.044205\">https://doi.org/10.1103/PhysRevE.110.044205</ext-link></mixed-citation></ref>",
-    "<ref id=\"CR13\"><label>13.</label><mixed-citation publication-type=\"other\">Khoo, Z.Y., Wu, D., Low, J.S.C., Bressan, S.: Periodic Hamiltonian neural networks. IEEE Trans. Artif. Intell. <bold>1</bold>(01), 1\u20139 (5555). <ext-link ext-link-type=\"doi\" xlink:href=\"10.1109/TAI.2024.3515934\">https://doi.org/10.1109/TAI.2024.3515934</ext-link></mixed-citation></ref>",
-    "<ref id=\"CR14\"><label>14.</label><mixed-citation publication-type=\"other\">Kingma, D.P., Welling, M.: Auto-encoding variational bayes. In: 2nd International Conference on Learning Representations, ICLR 2014, Banff, AB, Canada, 14\u201316 April 2014, Conference Track Proceedings (2014)</mixed-citation></ref>",
-    "<ref id=\"CR15\"><label>15.</label><mixed-citation publication-type=\"other\">Levina, E., Bickel, P.: Maximum likelihood estimation of intrinsic dimension. In: Advances in Neural Information Processing Systems, vol. 17 (2004)</mixed-citation></ref>",
-    "<ref id=\"CR16\"><label>16.</label><mixed-citation publication-type=\"other\">Meyer, K.R., Hall, G.R.: Hamiltonian Differential Equations and the N-Body Problem, pp. 1\u201332. Springer, New York, (1992)</mixed-citation></ref>",
-    "<ref id=\"CR17\"><label>17.</label><mixed-citation publication-type=\"other\">Nolte, D.D.: The tangled tale of phase space. In: Galileo Unbound: A Path Across Life, the Universe and Everything. Oxford University Press (2018)</mixed-citation></ref>",
-    "<ref id=\"CR18\"><label>18.</label><mixed-citation publication-type=\"confproc\"><person-group person-group-type=\"author\"><name><surname>Sasaki</surname><given-names>R</given-names></name><name><surname>Takeishi</surname><given-names>N</given-names></name><name><surname>Yairi</surname><given-names>T</given-names></name><name><surname>Hori</surname><given-names>K</given-names></name></person-group><person-group person-group-type=\"editor\"><name><surname>Nayak</surname><given-names>AC</given-names></name><name><surname>Sharma</surname><given-names>A</given-names></name></person-group><article-title xml:lang=\"en\">Neural gray-box identification of nonlinear partial differential equations</article-title><source>PRICAI 2019: Trends in Artificial Intelligence</source><year>2019</year><publisher-loc>Cham</publisher-loc><publisher-name>Springer</publisher-name><fpage>309</fpage><lpage>321</lpage><pub-id pub-id-type=\"doi\">10.1007/978-3-030-29911-8_24</pub-id><volume content-type=\"number-in-series\">11671</volume></mixed-citation></ref>",
-    "<ref id=\"CR19\"><label>19.</label><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Wang</surname><given-names>Y</given-names></name><etal/></person-group><article-title xml:lang=\"en\">PredRNN: a recurrent neural network for spatiotemporal predictive learning</article-title><source>IEEE Trans. Pattern Anal. Mach. Intell.</source><year>2023</year><volume>45</volume><issue>2</issue><fpage>2208</fpage><lpage>2225</lpage><pub-id pub-id-type=\"doi\">10.1109/TPAMI.2022.3165153</pub-id></mixed-citation></ref>",
-    "<ref id=\"CR20\"><label>20.</label><mixed-citation publication-type=\"other\">Wu, H., et al.: Earthfarseer: versatile spatio-temporal dynamical systems modeling in one model. In: Thirty-Eighth AAAI Conference on Artificial Intelligence (2024)</mixed-citation></ref>"
+    "<ref id=\"CR1\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Adam</surname><given-names>A</given-names></name></person-group><article-title xml:lang=\"en\">Physics of the upper mantle \u2013 a review</article-title><source>Act Geod Geophy Mont Hungary</source><year>1993</year><volume>28</volume><fpage>151</fpage><lpage>195</lpage></mixed-citation></ref>",
+    "<ref id=\"CR2\"><mixed-citation publication-type=\"book\"><person-group person-group-type=\"author\"><name><surname>Anderson</surname><given-names>DL</given-names></name></person-group><source>Theory of the earth</source><year>1989</year><publisher-loc>London</publisher-loc><publisher-name>Blackwell</publisher-name></mixed-citation></ref>",
+    "<ref id=\"CR3\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Anderssen</surname><given-names>RS</given-names></name><name><surname>Seneta</surname><given-names>E</given-names></name></person-group><article-title xml:lang=\"en\">New analysis of geomagnetic Dst field of the magnetic storm of June 18\u201319, 1936</article-title><source>J Geophys Res</source><year>1969</year><volume>74</volume><fpage>2768</fpage><lpage>2773</lpage><pub-id pub-id-type=\"doi\">10.1029/JB074i010p02768</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR4\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Anderssen</surname><given-names>RS</given-names></name><name><surname>Doyle</surname><given-names>MA</given-names></name><name><surname>Petersons</surname><given-names>HF</given-names></name><name><surname>Seneta</surname><given-names>E</given-names></name></person-group><article-title xml:lang=\"en\">On the smoothing and spherical harmonic analysis of the storm of September 25, 1958</article-title><source>J Geophys Res</source><year>1970</year><volume>75</volume><fpage>2569</fpage><lpage>2577</lpage><pub-id pub-id-type=\"doi\">10.1029/JA075i013p02569</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR5\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Arora</surname><given-names>BR</given-names></name><name><surname>Campbell</surname><given-names>WH</given-names></name><name><surname>Schiffmacher</surname><given-names>ER</given-names></name></person-group><article-title xml:lang=\"en\">Upper mantle electrical conductivity in the Himalayan region</article-title><source>J Geomagnetism Geoelectricity</source><year>1995</year><volume>47</volume><fpage>653</fpage><lpage>665</lpage></mixed-citation></ref>",
+    "<ref id=\"CR6\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Banks</surname><given-names>RJ</given-names></name></person-group><article-title xml:lang=\"en\">Geomagnetic variations and the electrical conductivity of the upper mantle</article-title><source>Geophys J R Astr Soc</source><year>1969</year><volume>17</volume><fpage>457</fpage><lpage>487</lpage></mixed-citation></ref>",
+    "<ref id=\"CR7\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Banks</surname><given-names>RJ</given-names></name></person-group><article-title xml:lang=\"en\">Complex demodulation of geomagnetic data and the estimation of transfer function</article-title><source>Geophys J R Astr Soc</source><year>1975</year><volume>43</volume><fpage>87</fpage><lpage>101</lpage></mixed-citation></ref>",
+    "<ref id=\"CR8\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Cagniard</surname><given-names>L</given-names></name></person-group><article-title xml:lang=\"en\">Basic theory of magnetotelluric method of geophysical prospecting</article-title><source>Geophysics</source><year>1953</year><volume>18</volume><fpage>605</fpage><lpage>635</lpage><pub-id pub-id-type=\"doi\">10.1190/1.1437915</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR9\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Campbell</surname><given-names>WH</given-names></name></person-group><article-title xml:lang=\"en\">The upper mantle conductivity analysis method using observatory records of geomagnetic field</article-title><source>Pure Appl Geophys</source><year>1987</year><volume>125</volume><fpage>427</fpage><lpage>457</lpage><pub-id pub-id-type=\"doi\">10.1007/BF00874505</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR10\"><mixed-citation publication-type=\"book\"><person-group person-group-type=\"author\"><name><surname>Campbell</surname><given-names>WH</given-names></name></person-group><source>Introduction to geomagnetic fields</source><year>2003</year><publisher-loc>Cambridge</publisher-loc><publisher-name>Cambridge University Press</publisher-name></mixed-citation></ref>",
+    "<ref id=\"CR11\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Campbell</surname><given-names>WH</given-names></name><name><surname>Anderssen</surname><given-names>RS</given-names></name></person-group><article-title xml:lang=\"en\">Conductivity of the subcontinental upper mantle: an analysis using quiet-day geomagnetic records of North America</article-title><source>J Geomagnetism Geoelectricity</source><year>1983</year><volume>35</volume><fpage>367</fpage><lpage>382</lpage></mixed-citation></ref>",
+    "<ref id=\"CR12\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Campbell</surname><given-names>WH</given-names></name><name><surname>Schiffmacher</surname><given-names>ER</given-names></name></person-group><article-title xml:lang=\"en\">Upper mantle electrical conductivity for seven subcontinental regions of the Earth</article-title><source>J Geomagnetism Geoelectricity</source><year>1988</year><volume>40</volume><fpage>1387</fpage><lpage>1406</lpage></mixed-citation></ref>",
+    "<ref id=\"CR13\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chandrasekhar</surname><given-names>E</given-names></name></person-group><article-title xml:lang=\"en\">Geo-electrical structure of the mantle beneath the Indian region derived from the 27-day variation and its harmonics</article-title><source>Earth Planets Space</source><year>2000</year><volume>52</volume><fpage>587</fpage><lpage>594</lpage></mixed-citation></ref>",
+    "<ref id=\"CR14\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chandrasekhar</surname><given-names>E</given-names></name><name><surname>Alex</surname><given-names>S</given-names></name></person-group><article-title xml:lang=\"en\">On the anomalous features of the geomagnetic quiet-day field variations at Nagpur, India</article-title><source>Geophys J Int</source><year>1996</year><volume>127</volume><fpage>703</fpage><lpage>707</lpage><pub-id pub-id-type=\"doi\">10.1111/j.1365-246X.1996.tb04048.x</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR15\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chandrasekhar</surname><given-names>E</given-names></name><name><surname>Arora</surname><given-names>BR</given-names></name></person-group><article-title xml:lang=\"en\">Upper mantle electrical conductivity distribution beneath the Indian sub-continent using geomagnetic storm-time variations</article-title><source>Memoir Geol Soc Ind</source><year>1992</year><volume>24</volume><fpage>149</fpage><lpage>157</lpage></mixed-citation></ref>",
+    "<ref id=\"CR16\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chandrasekhar</surname><given-names>E</given-names></name><name><surname>Arora</surname><given-names>BR</given-names></name></person-group><article-title xml:lang=\"en\">On the source field geometry and geomagnetic induction in southern India</article-title><source>J Geomagnetism Geoelectricity</source><year>1994</year><volume>46</volume><fpage>815</fpage><lpage>825</lpage></mixed-citation></ref>",
+    "<ref id=\"CR17\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chandrasekhar</surname><given-names>E</given-names></name><name><surname>Oshiman</surname><given-names>N</given-names></name><name><surname>Yumoto</surname><given-names>K</given-names></name></person-group><article-title xml:lang=\"en\">On the role of oceans in the geomagnetic induction by Sq along the 210\u00b0 magnetic meridian region</article-title><source>Earth Planets Space</source><year>2003</year><volume>55</volume><fpage>315</fpage><lpage>326</lpage></mixed-citation></ref>",
+    "<ref id=\"CR18\"><mixed-citation publication-type=\"book\"><person-group person-group-type=\"author\"><name><surname>Chapman</surname><given-names>S</given-names></name><name><surname>Bartels</surname><given-names>J</given-names></name></person-group><source>Geomagnetism</source><year>1940</year><publisher-loc>Oxford</publisher-loc><publisher-name>Oxford University Press</publisher-name></mixed-citation></ref>",
+    "<ref id=\"CR19\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chapman</surname><given-names>S</given-names></name><name><surname>Price</surname><given-names>AT</given-names></name></person-group><article-title xml:lang=\"en\">The electrical and magnetic state of the interior of the earth as inferred from terrestrial magnetic variations</article-title><source>Phil Trans R Soc Lond</source><year>1930</year><volume>A-229</volume><fpage>427</fpage><lpage>460</lpage><pub-id pub-id-type=\"doi\">10.1098/rsta.1930.0010</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR20\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Chen</surname><given-names>J</given-names></name><name><surname>Inoue</surname><given-names>T</given-names></name><name><surname>Weidner</surname><given-names>DJ</given-names></name><name><surname>Wu</surname><given-names>Y</given-names></name><name><surname>Vaughan</surname><given-names>MT</given-names></name></person-group><article-title xml:lang=\"en\">Strength and water weakening of mantle minerals, olivine, wadsleyite and ringwoodite</article-title><source>Geophys Res Lett</source><year>1998</year><volume>25</volume><fpage>575</fpage><lpage>578</lpage><pub-id pub-id-type=\"doi\">10.1029/98GL00043</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR21\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Constable</surname><given-names>SC</given-names></name></person-group><article-title xml:lang=\"en\">Constraints on mantle electrical conductivity from field and laboratory measurements</article-title><source>J Geomagnetism Geoelectricity</source><year>1993</year><volume>45</volume><fpage>1</fpage><lpage>22</lpage></mixed-citation></ref>",
+    "<ref id=\"CR22\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Constable</surname><given-names>SC</given-names></name><name><surname>Duba</surname><given-names>A</given-names></name></person-group><article-title xml:lang=\"en\">The electrical conductivity of olivine, a dunite, and the mantle</article-title><source>J Geophys Res</source><year>1990</year><volume>95</volume><fpage>6967</fpage><lpage>6978</lpage><pub-id pub-id-type=\"doi\">10.1029/JB095iB05p06967</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR23\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Constable</surname><given-names>SC</given-names></name><name><surname>Shankland</surname><given-names>TJ</given-names></name><name><surname>Duba</surname><given-names>A</given-names></name></person-group><article-title xml:lang=\"en\">The electrical conductivity of an isotropic olivine mantle</article-title><source>J Geophys Res</source><year>1992</year><volume>97</volume><fpage>3397</fpage><lpage>3404</lpage><pub-id pub-id-type=\"doi\">10.1029/91JB02453</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR24\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Dziewonski</surname><given-names>AM</given-names></name><name><surname>Anderson</surname><given-names>DL</given-names></name></person-group><article-title xml:lang=\"en\">Preliminary reference earth model</article-title><source>Phys Earth Planet Inter</source><year>1981</year><volume>25</volume><fpage>297</fpage><lpage>356</lpage><pub-id pub-id-type=\"doi\">10.1016/0031-9201(81)90046-7</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR25\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Egbert</surname><given-names>GD</given-names></name><name><surname>Booker</surname><given-names>JR</given-names></name></person-group><article-title xml:lang=\"en\">Very long period magnetotellurics at Tucson observatory: implications for mantle conductivity</article-title><source>J Geophys Res</source><year>1992</year><volume>97</volume><fpage>15099</fpage><lpage>15115</lpage><pub-id pub-id-type=\"doi\">10.1029/92JB01251</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR26\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Irifune</surname><given-names>T</given-names></name><name><surname>Kubo</surname><given-names>N</given-names></name><name><surname>Ichiki</surname><given-names>M</given-names></name><name><surname>Yamasaki</surname><given-names>Y</given-names></name></person-group><article-title xml:lang=\"en\">Phase transformations in serpentine and transportation of water into the lower mantle</article-title><source>Geophys Res Lett</source><year>1998</year><volume>25</volume><fpage>203</fpage><lpage>206</lpage><pub-id pub-id-type=\"doi\">10.1029/97GL03572</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR27\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Ito</surname><given-names>E</given-names></name><name><surname>Katsura</surname><given-names>T</given-names></name></person-group><article-title xml:lang=\"en\">A temperature profile of the mantle transition zone</article-title><source>Geophys Res Lett</source><year>1989</year><volume>16</volume><fpage>425</fpage><lpage>428</lpage><pub-id pub-id-type=\"doi\">10.1029/GL016i005p00425</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR28\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Ito</surname><given-names>E</given-names></name><name><surname>Takahashi</surname><given-names>E</given-names></name></person-group><article-title xml:lang=\"en\">Post-spinel transformations in the system MgSiO4-Fe2SiO4 and some geophysical implications</article-title><source>J Geophys Res</source><year>1988</year><volume>94</volume><fpage>10637</fpage><lpage>10646</lpage><pub-id pub-id-type=\"doi\">10.1029/JB094iB08p10637</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR29\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Jones</surname><given-names>AG</given-names></name></person-group><article-title xml:lang=\"en\">Observations of the electrical asthenosphere beneath Scandinavia</article-title><source>Tectonophys</source><year>1982</year><volume>90</volume><fpage>37</fpage><lpage>55</lpage><pub-id pub-id-type=\"doi\">10.1016/0040-1951(82)90252-9</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR30\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Karato</surname><given-names>S</given-names></name></person-group><article-title xml:lang=\"en\">The role of hydrogen in the electrical conductivity of upper mantle</article-title><source>Nature</source><year>1990</year><volume>347</volume><fpage>272</fpage><lpage>273</lpage><pub-id pub-id-type=\"doi\">10.1038/347272a0</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR31\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Katsura</surname><given-names>T</given-names></name><name><surname>Ito</surname><given-names>E</given-names></name></person-group><article-title xml:lang=\"en\">The system of Mg2SiO4-Fe2SiO4 at high pressures and temperatures: precise determination of stabilities of olivine, modified spinel and spinel</article-title><source>J Geophys Res</source><year>1989</year><volume>94</volume><fpage>15663</fpage><lpage>15670</lpage><pub-id pub-id-type=\"doi\">10.1029/JB094iB11p15663</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR32\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Kawakatsu</surname><given-names>H</given-names></name><name><surname>Niu</surname><given-names>F</given-names></name></person-group><article-title xml:lang=\"en\">Seismic evidence for a 920 km discontinuity in the mantle</article-title><source>Nature</source><year>1994</year><volume>371</volume><fpage>301</fpage><lpage>305</lpage><pub-id pub-id-type=\"doi\">10.1038/371301a0</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR33\"><mixed-citation publication-type=\"other\">Kelbert A, Schultz A, Egbert G (2009) Global electromagnetic induction constraints on transition-zone water content variations. Nature. doi:10.1038/nature08257</mixed-citation></ref>",
+    "<ref id=\"CR34\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Kennet</surname><given-names>BLN</given-names></name><name><surname>Engdahl</surname><given-names>ER</given-names></name></person-group><article-title xml:lang=\"en\">Travel times for global earthquake location and phase identification</article-title><source>Geophys J Int</source><year>1991</year><volume>105</volume><fpage>429</fpage><lpage>465</lpage><pub-id pub-id-type=\"doi\">10.1111/j.1365-246X.1991.tb06724.x</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR35\"><mixed-citation publication-type=\"other\">Kuvshinov A, Olsen N (2006) A global model of mantle conductivity derived from 5 years of CHAMP, \u00d8rsted, and SAC-C magnetic data. Geophys Res Lett. doi:10.1029/2006GL027083</mixed-citation></ref>",
+    "<ref id=\"CR36\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Langel</surname><given-names>RA</given-names></name></person-group><article-title xml:lang=\"en\">Study of the crust and mantle using magnetic surveys by MAGSAT and other satellites</article-title><source>Proc Ind Acad Sci</source><year>1990</year><volume>99</volume><fpage>581</fpage><lpage>618</lpage></mixed-citation></ref>",
+    "<ref id=\"CR37\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Lebedev</surname><given-names>S</given-names></name><name><surname>Chevrot</surname><given-names>S</given-names></name><name><surname>van der Hilst</surname><given-names>RD</given-names></name></person-group><article-title xml:lang=\"en\">Seismic evidence for olivine phase changes at the 410 and 660-kilometer discontinuities</article-title><source>Science</source><year>2002</year><volume>296</volume><fpage>1300</fpage><pub-id pub-id-type=\"doi\">10.1126/science.1069407</pub-id><comment>doi:10.1126/science.1069407</comment></mixed-citation></ref>",
+    "<ref id=\"CR38\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Lilley</surname><given-names>FEM</given-names></name><name><surname>Sloane</surname><given-names>MN</given-names></name></person-group><article-title xml:lang=\"en\">On estimating electrical conductivity using gradient data from magnetometer arrays</article-title><source>J Geomagnetism Geoelectricity</source><year>1976</year><volume>28</volume><fpage>321</fpage><lpage>328</lpage></mixed-citation></ref>",
+    "<ref id=\"CR39\"><mixed-citation publication-type=\"other\">Ohtani E, Sakai T (2008) Recent advances in the study of mantle phase transitions. Phys Earth Planet Int. doi:org/10.1016/j.pepi.2008.07.024</mixed-citation></ref>",
+    "<ref id=\"CR40\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Olsen</surname><given-names>N</given-names></name></person-group><article-title xml:lang=\"en\">The electrical conductivity of the mantle beneath Europe derived from C-responses from 3 to 720 hours</article-title><source>Geophys J Int</source><year>1998</year><volume>133</volume><fpage>298</fpage><lpage>308</lpage><pub-id pub-id-type=\"doi\">10.1046/j.1365-246X.1998.00503.x</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR41\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Olsen</surname><given-names>N</given-names></name></person-group><article-title xml:lang=\"en\">Induction studies with satellite data</article-title><source>Surv Geophys</source><year>1999</year><volume>20</volume><fpage>309</fpage><lpage>340</lpage><pub-id pub-id-type=\"doi\">10.1023/A:1006611303582</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR42\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Petersons</surname><given-names>HF</given-names></name><name><surname>Anderssen</surname><given-names>RS</given-names></name></person-group><article-title xml:lang=\"en\">On the spherical symmetry of the electrical conductivity of the earth\u2019s mantle</article-title><source>J Geomagnetism Geoelectricity</source><year>1990</year><volume>42</volume><fpage>1309</fpage><lpage>1324</lpage></mixed-citation></ref>",
+    "<ref id=\"CR43\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Rikitake</surname><given-names>T</given-names></name><name><surname>Sato</surname><given-names>S</given-names></name></person-group><article-title xml:lang=\"en\">The geomagnetic Dst field of the magnetic storm on June 18\u201319, 1936</article-title><source>Bull Earthquake Res Inst</source><year>1957</year><volume>35</volume><fpage>7</fpage><lpage>21</lpage></mixed-citation></ref>",
+    "<ref id=\"CR44\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Schmucker</surname><given-names>U</given-names></name></person-group><article-title xml:lang=\"en\">Anomalies of geomagnetic variations in south western United States</article-title><source>Bull Scripps Inst Oceanogr</source><year>1970</year><volume>13</volume><fpage>1</fpage><lpage>165</lpage></mixed-citation></ref>",
+    "<ref id=\"CR45\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Schmucker</surname><given-names>U</given-names></name></person-group><article-title xml:lang=\"en\">Regional induction studies: a review of methods and results</article-title><source>Phys Earth Planet Inter</source><year>1973</year><volume>7</volume><fpage>251</fpage><lpage>265</lpage><pub-id pub-id-type=\"doi\">10.1016/0031-9201(73)90061-7</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR46\"><mixed-citation publication-type=\"book\"><person-group person-group-type=\"author\"><name><surname>Schmucker</surname><given-names>U</given-names></name></person-group><person-group person-group-type=\"editor\"><name><surname>Fuchs</surname><given-names>K</given-names></name><name><surname>Soffel</surname><given-names>H</given-names></name></person-group><article-title xml:lang=\"en\">Magnetic and electric fields due to electromagnetic induction by external sources</article-title><source>Landolt Bornstein numerical data and functional relationships in science and technology</source><year>1985</year><publisher-loc>Berlin</publisher-loc><publisher-name>Springer</publisher-name><comment>New series group V vol 2b.</comment></mixed-citation></ref>",
+    "<ref id=\"CR47\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Schmucker</surname><given-names>U</given-names></name></person-group><article-title xml:lang=\"en\">Substitute conductors for electromagnetic response estimates</article-title><source>Pure Appl Geophys</source><year>1987</year><volume>125</volume><fpage>341</fpage><lpage>367</lpage><pub-id pub-id-type=\"doi\">10.1007/BF00874501</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR48\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Schmucker</surname><given-names>U</given-names></name></person-group><article-title xml:lang=\"en\">A spherical harmonic analysis of solar daily variations in the years 1964\u20131965: response estimates and source fields for global induction\u2014II Results</article-title><source>Geophys J Int</source><year>1999</year><volume>136</volume><fpage>455</fpage><lpage>476</lpage><pub-id pub-id-type=\"doi\">10.1046/j.1365-246X.1999.00743.x</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR49\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Schultz</surname><given-names>A</given-names></name><name><surname>Kurtz</surname><given-names>RD</given-names></name><name><surname>Chave</surname><given-names>AD</given-names></name><name><surname>Jones</surname><given-names>AG</given-names></name></person-group><article-title xml:lang=\"en\">Conductivity discontinuities in the upper mantle beneath a stable craton</article-title><source>Geophys Res Lett</source><year>1993</year><volume>20</volume><fpage>2941</fpage><lpage>2944</lpage><pub-id pub-id-type=\"doi\">10.1029/93GL02833</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR50\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Semenov</surname><given-names>VYu</given-names></name><name><surname>Jozwiak</surname><given-names>W</given-names></name></person-group><article-title xml:lang=\"en\">Model of the geoelectrical structure of the mid- and lower mantle in the Europe\u2013Asia region</article-title><source>Geophys J Int</source><year>1999</year><volume>138</volume><fpage>549</fpage><lpage>552</lpage><pub-id pub-id-type=\"doi\">10.1046/j.1365-246X.1999.00888.x</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR51\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Semenov</surname><given-names>VYu</given-names></name><name><surname>Adam</surname><given-names>A</given-names></name><name><surname>Hvozdara</surname><given-names>M</given-names></name><name><surname>Wesztergom</surname><given-names>V</given-names></name></person-group><article-title xml:lang=\"en\">Geoelectrical structure of the earth\u2019s mantle in Pannonian basin</article-title><source>Acta Geod Geophys Hungary</source><year>1997</year><volume>32</volume><fpage>151</fpage><lpage>168</lpage></mixed-citation></ref>",
+    "<ref id=\"CR52\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Wait</surname><given-names>JR</given-names></name></person-group><article-title xml:lang=\"en\">On the relation between telluric currents and the earth\u2019s magnetic field</article-title><source>Geophysics</source><year>1954</year><volume>19</volume><fpage>281</fpage><lpage>289</lpage><pub-id pub-id-type=\"doi\">10.1190/1.1437994</pub-id></mixed-citation></ref>",
+    "<ref id=\"CR53\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Weidelt</surname><given-names>P</given-names></name></person-group><article-title xml:lang=\"en\">The inverse problem of geomagnetic induction</article-title><source>J Geophys</source><year>1972</year><volume>38</volume><fpage>257</fpage><lpage>289</lpage></mixed-citation></ref>",
+    "<ref id=\"CR54\"><mixed-citation publication-type=\"other\">Whittal KP, Oldenburg DW (1992) Inversion of magnetotelluric data for one dimensional conductivity. In: Fitterman DV (ed) Geophys monograph Series. Society of Exploration Geophysicists, vol 5. SEG Publication, pp 1\u2013114</mixed-citation></ref>",
+    "<ref id=\"CR55\"><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Xu</surname><given-names>Y</given-names></name><name><surname>Poe</surname><given-names>B T</given-names></name><name><surname>Shankland</surname><given-names>TJ</given-names></name><name><surname>Rubie</surname><given-names>DC</given-names></name></person-group><article-title xml:lang=\"en\">Electrical conductivity of olivine, wadsleyite, and ringwoodite under upper-mantle conditions</article-title><source>Science</source><year>1998</year><volume>280</volume><fpage>1415</fpage><pub-id pub-id-type=\"doi\">10.1126/science.280.5368.1415</pub-id><comment>doi:10.1126/science.280.5368.1415</comment></mixed-citation></ref>"
   ],
   "title": {
-    "textEnglish": "Physics-Informed Discovery of\u00a0State Variables in\u00a0Second-Order and\u00a0Hamiltonian Systems"
+    "textEnglish": "Regional Electromagnetic Induction Studies Using Long Period Geomagnetic Variations"
   }
 }
