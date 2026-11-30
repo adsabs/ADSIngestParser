@@ -104,26 +104,14 @@
     "printDate": "2025"
   },
   "publication": {
-    "ISSN": [
-      {
-        "issnString": "2364-5830",
-        "pubtype": "print"
-      },
-      {
-        "issnString": "electronic",
-        "pubtype": "2364-5849"
-      }
-    ],
-    "pubName": "Tensor Computation for Seismic Data Processing: Linking Theory and Practice",
-    "pubYear": "2025",
-    "volumeNum": "6"
+    "pubYear": "2025"
   },
   "recordData": {
     "createdTime": "",
     "loadFormat": "Springer",
     "loadLocation": "",
     "loadType": "fromFile",
-    "parsedTime": "2026-10-08T18:18:41.190403Z",
+    "parsedTime": "2026-06-03T17:24:54.301353Z",
     "recordOrigin": ""
   },
   "subtitle": {

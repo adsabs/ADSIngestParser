@@ -218,8 +218,8 @@
   "publication": {
     "ISSN": [
       {
-        "issnString": "0302-9743",
-        "pubtype": "print"
+        "issnString": "print",
+        "pubtype": "0302-9743"
       },
       {
         "issnString": "electronic",
@@ -235,7 +235,7 @@
     "loadFormat": "Springer",
     "loadLocation": "",
     "loadType": "fromFile",
-    "parsedTime": "2026-10-08T18:20:28.978538Z",
+    "parsedTime": "2026-11-24T19:40:47.959497Z",
     "recordOrigin": ""
   },
   "references": [
