@@ -177,12 +177,6 @@ class SpringerParser(BaseBeautifulSoupParser):
             isbns.append({"type": content_type, "isbn_str": self._detag(i, [])})
         self.base_metadata["isbn"] = isbns
 
-        # Only use collection-meta for series
-        # Ignore subseries
-        series_meta = self.toplevel.find(
-            "collection-meta", attrs={"collection-type": "series"}
-        )
-
         # Handle both print & electronic ISSNs
         # <issn publication-format="[print or electronic]">
         # Only series have ISSNs
@@ -193,8 +187,8 @@ class SpringerParser(BaseBeautifulSoupParser):
                 issn_string = self._detag(i, [])
 
                 issns.append({
-                    "type": publication_format,
-                    "issn_str": issn_string,
+                    "pubtype_string": publication_format,
+                    "issn_string": issn_string,
                 })
 
             self.base_metadata["issn"] = issns
@@ -438,8 +432,12 @@ class SpringerParser(BaseBeautifulSoupParser):
         # CHAPTERS
         # Book has <collection-meta> only if part of a series
         if self.toplevel.find("collection-meta", None):
-            self.collectionmeta = self.toplevel.find("collection-meta")
-        # <collection-meta> has 2 collection-type="series" & "subseries"
+            #self.collectionmeta = self.toplevel.find("collection-meta")
+            # <collection-meta> has 2 collection-type="series" & "subseries"
+            # Only use series, ignore subseries
+            self.collectionmeta = self.toplevel.find(
+                "collection-meta", attrs={"collection-type": "series"}
+            )
 
         # All books have <book-meta>
         if self.toplevel.find("book-meta", None):
