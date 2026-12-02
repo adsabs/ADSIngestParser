@@ -110,8 +110,8 @@
         "pubtype": "print"
       },
       {
-        "issnString": "electronic",
-        "pubtype": "2364-5849"
+        "issnString": "2364-5849",
+        "pubtype": "electronic"
       }
     ],
     "pubName": "Tensor Computation for Seismic Data Processing: Linking Theory and Practice",
