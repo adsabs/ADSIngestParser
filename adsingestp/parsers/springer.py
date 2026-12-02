@@ -177,16 +177,27 @@ class SpringerParser(BaseBeautifulSoupParser):
             isbns.append({"type": content_type, "isbn_str": self._detag(i, [])})
         self.base_metadata["isbn"] = isbns
 
+        # Only use collection-meta for series
+        # Ignore subseries
+        series_meta = self.toplevel.find(
+            "collection-meta", attrs={"collection-type": "series"}
+        )
+
         # Handle both print & electronic ISSNs
         # <issn publication-format="[print or electronic]">
         # Only series have ISSNs
         if self.collectionmeta:
-            issn_all = self.collectionmeta.find_all("issn")
+            #issn_all = self.collectionmeta.find_all("issn")
             issns = []
-            for i in issn_all:
-                if i.get("publication-format", ""):
-                    content_type = i.get("publication-format")
-                    issns.append({"pubtype": content_type, "issnString": self._detag(i, [])})
+            for i in self.collectionmeta.find_all("issn"):
+                issns.append({
+                    "pubtype": i.get("publication-format"),
+                    "issnString": self._detag(i, []),
+                })
+            #for i in issn_all:
+            #    if i.get("publication-format", ""):
+            #        content_type = i.get("publication-format")
+            #        issns.append({"pubtype": content_type, "issnString": self._detag(i, [])})
             self.base_metadata["issn"] = issns
 
     def _parse_keywords(self):
