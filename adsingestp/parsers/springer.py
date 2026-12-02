@@ -184,7 +184,7 @@ class SpringerParser(BaseBeautifulSoupParser):
             issn_all = self.collectionmeta.find_all("issn")
             issns = []
             for i in issn_all:
-                issns.append((i.get("pub-type", ""), self._detag(i, [])))
+                issns.append((i.get("publication-format", ""), self._detag(i, [])))
             self.base_metadata["issn"] = issns
 
     def _parse_keywords(self):
