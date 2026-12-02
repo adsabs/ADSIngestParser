@@ -186,10 +186,10 @@ class SpringerParser(BaseBeautifulSoupParser):
                 publication_format = i.get("publication-format")
                 issn_string = self._detag(i, [])
 
-                issns.append({
+                issns.append((
                     "pubtype_string": publication_format,
                     "issn_string": issn_string,
-                })
+                ))
 
             self.base_metadata["issn"] = issns
 
