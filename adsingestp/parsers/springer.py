@@ -426,7 +426,7 @@ class SpringerParser(BaseBeautifulSoupParser):
         # CHAPTERS
         # Book has <collection-meta> only if part of a series
         if self.toplevel.find("collection-meta", None):
-            #self.collectionmeta = self.toplevel.find("collection-meta")
+            # self.collectionmeta = self.toplevel.find("collection-meta")
             # <collection-meta> has 2 collection-type="series" & "subseries"
             # Only use series, ignore subseries
             self.collectionmeta = self.toplevel.find(
