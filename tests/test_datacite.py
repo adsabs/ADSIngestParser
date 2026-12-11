@@ -26,6 +26,7 @@ class TestDatacite(unittest.TestCase):
             "datacite_null_valueuri",
             "datacite-metadata-sample-v2.0",
             "datacite-ornldaac-kernel2.2-0010",
+            "datacite_malformed_affil",
             "zenodo_test",
             "zenodo_test2",
             "zenodo_test3",
