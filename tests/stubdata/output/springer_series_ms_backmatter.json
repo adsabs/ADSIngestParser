@@ -1,0 +1,145 @@
+{
+  "authors": [
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/04qr3zq92",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.54549.39",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0004 0369 4060",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "School of Information and Communication Engineering and Center for Information Geoscience, University of Electronic Science and Technology of China, Chengdu, China"
+        }
+      ],
+      "name": {
+        "given_name": "Feng",
+        "surname": "Qian"
+      }
+    },
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/04w9fbh59",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.31880.32",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0000 8780 1230",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "School of Cyberspace Security, Beijing University of Posts and Telecommunications, Beijing, China"
+        }
+      ],
+      "name": {
+        "given_name": "Shengli",
+        "surname": "Pan"
+      }
+    },
+    {
+      "affiliation": [
+        {
+          "affPubID": [
+            {
+              "affID": "https://ror.org/03h17x602",
+              "affIDType": "ROR"
+            },
+            {
+              "affID": "grid.437806.e",
+              "affIDType": "GRID"
+            },
+            {
+              "affID": "0000 0004 0644 5828",
+              "affIDType": "ISNI"
+            }
+          ],
+          "affPubRaw": "State Key Laboratory of Oil and Gas Reservoir Geology and Exploitation and School of Geoscience and Technology, Southwest Petroleum University, Chengdu, China"
+        }
+      ],
+      "name": {
+        "given_name": "Gulan",
+        "surname": "Zhang"
+      }
+    }
+  ],
+  "comments": [
+    {
+      "commentText": "Earth Sciences; Earth Sciences, general; Geophysics/Geodesy; Environmental Physics"
+    }
+  ],
+  "copyright": {
+    "statement": "\u00a9 The Editor(s) (if applicable) and The Author(s), under exclusive license to Springer Nature Switzerland AG 2025",
+    "status": true
+  },
+  "persistentIDs": [
+    {
+      "DOI": "10.1007/978-3-031-78900-7",
+      "ISBN": [
+        {
+          "isbnString": "978-3-031-78899-4",
+          "pubtype": "ppub"
+        },
+        {
+          "isbnString": "978-3-031-78900-7",
+          "pubtype": "epub"
+        }
+      ]
+    }
+  ],
+  "pubDate": {
+    "printDate": "2025"
+  },
+  "publication": {
+    "ISSN": [
+      {
+        "issnString": "2364-5830",
+        "pubtype": "print"
+      },
+      {
+        "issnString": "2364-5849",
+        "pubtype": "electronic"
+      }
+    ],
+    "pubName": "Tensor Computation for Seismic Data Processing: Linking Theory and Practice",
+    "pubYear": "2025",
+    "volumeNum": "6"
+  },
+  "recordData": {
+    "createdTime": "",
+    "loadFormat": "Springer",
+    "loadLocation": "",
+    "loadType": "fromFile",
+    "parsedTime": "",
+    "recordOrigin": ""
+  },
+  "references": [
+    "<ref id=\"CR1\"><label>1.</label><mixed-citation publication-type=\"other\">Liu Y, Liu J, Long Z, Zhu C (2022) Tensor computation for data analysis. Springer</mixed-citation></ref>",
+    "<ref id=\"CR2\"><label>2.</label><mixed-citation publication-type=\"other\">Kossaifi J, Panagakis Y, Anandkumar A, Pantic M (2016) Tensorly: tensor learning in python. arXiv preprint <ext-link ext-link-type=\"uri\" xlink:href=\"http://arxiv.org/abs/1610.09555\">arXiv:1610.09555</ext-link></mixed-citation></ref>",
+    "<ref id=\"CR3\"><label>3.</label><mixed-citation publication-type=\"journal\"><person-group person-group-type=\"author\"><name><surname>Usvyatsov</surname><given-names>M</given-names></name><name><surname>Ballester-Ripoll</surname><given-names>R</given-names></name><name><surname>Schindler</surname><given-names>K</given-names></name></person-group><article-title xml:lang=\"en\">tntorch: Tensor network learning with PyTorch</article-title><source>J Mach Learn Res</source><year>2022</year><volume>23</volume><issue>208</issue><fpage>1</fpage><lpage>6</lpage></mixed-citation></ref>",
+    "<ref id=\"CR4\"><label>4.</label><mixed-citation publication-type=\"other\">Kolda TG, Bader BW (2006) Matlab tensor toolbox. Technical report, Sandia National Laboratories (SNL), Albuquerque, NM, and Livermore, CA</mixed-citation></ref>",
+    "<ref id=\"CR5\"><label>5.</label><mixed-citation publication-type=\"other\">Vervliet N, Debals O, De Lathauwer L (2016) Tensorlab 3.0-numerical optimization strategies for large-scale constrained and coupled matrix/tensor factorization. In: 2016 50th Asilomar conference on signals, systems and computers. IEEE, pp 1733\u20131738</mixed-citation></ref>",
+    "<ref id=\"CR6\"><label>6.</label><mixed-citation publication-type=\"other\">Kao Y-J, Hsieh Y-D, Chen P (2015) Uni10: an open-source library for tensor network algorithms. J Phys: Conf Ser (1):012040. IOP Publishing</mixed-citation></ref>",
+    "<ref id=\"CR7\"><label>7.</label><mixed-citation publication-type=\"other\">Smith S, Ravindran N, Sidiropoulos ND, Karypis G (2015) SPLATT: efficient and parallel sparse tensor-matrix multiplication. In: 2015 IEEE international parallel and distributed processing symposium. IEEE, pp 61\u201370</mixed-citation></ref>",
+    "<ref id=\"CR8\"><label>8.</label><mixed-citation publication-type=\"other\">Kisil I, Calvi GG, Dees BS, Mandic DP (2011) Hottbox: higher order tensor toolbox (2021). arXiv preprint <ext-link ext-link-type=\"uri\" xlink:href=\"http://arxiv.org/abs/2111.15662\">arXiv:2111.15662</ext-link></mixed-citation></ref>"
+  ],
+  "subtitle": {
+    "textEnglish": "Linking Theory and Practice"
+  },
+  "title": {
+    "textEnglish": "Tensor Computation for Seismic Data Processing"
+  }
+}
