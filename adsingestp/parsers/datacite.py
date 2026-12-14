@@ -85,7 +85,9 @@ class DataciteParser(BaseBeautifulSoupParser):
             if c.find_all("affiliation"):
                 aff = []
                 for a in c.find_all("affiliation"):
-                    aff.append(a.get_text())
+                    affstr = self._clean_output(a.get_text())
+                    # strip leading/trailing spaces and linefeeds!
+                    aff.append(affstr)
                 for ct in contrib_tmp:
                     ct["aff"] = aff
 
