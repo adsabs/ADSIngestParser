@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?><component xmlns="http://www.wiley.com/namespaces/wiley" xmlns:wiley="http://www.wiley.com/namespaces/wiley/wiley" type="serialArticle" version="2.0" xml:id="mee314325" xml:lang="en">
+<header>
+<publicationMeta level="product">
+<doi origin="wiley" registered="yes">10.1111/(ISSN)2041-210X</doi>
+<issn type="print">2041-210X</issn>
+<issn type="electronic">2041-210X</issn>
+<idGroup>
+<id type="product" value="MEE3"/>
+</idGroup>
+<titleGroup>
+<title sort="METHODS IN ECOLOGY AND EVOLUTION" type="main">Methods in Ecology and Evolution</title>
+<title type="short">Methods Ecol Evol</title>
+</titleGroup>
+</publicationMeta>
+<publicationMeta level="part" position="100">
+<doi origin="wiley">10.1111/mee3.v15.10</doi>
+<copyright ownership="publisher"><i>Methods in Ecology and Evolution</i> © 2024 British Ecological Society</copyright>
+<numberingGroup>
+<numbering number="15" type="journalVolume">15</numbering>
+<numbering type="journalIssue">10</numbering>
+</numberingGroup>
+<coverDate startDate="2024-10">October 2024</coverDate>
+</publicationMeta>
+<publicationMeta accessType="open" level="unit" position="60" status="forIssue" type="perspective">
+<doi>10.1111/2041-210X.14325</doi>
+<idGroup>
+<id type="unit" value="MEE314325"/>
+<id type="society" value="MEE-24-03-153"/>
+<id type="relatedArticleDoi" value="10.1111/2041-210X.14395"/>
+<id type="relatedArticleDoi" value="10.1111/2041-210X.14396"/>
+<id type="relatedArticleDoi" value="10.1111/2041-210X.14397"/>
+<id type="relatedArticleDoi" value="10.1111/2041-210X.14398"/>
+</idGroup>
+<countGroup>
+<count number="7" type="pageTotal"/>
+</countGroup>
+<titleGroup>
+<title type="articleCategory">PERSPECTIVE</title>
+<title type="tocHeading1">PERSPECTIVE</title>
+</titleGroup>
+<copyright ownership="thirdParty">© 2024 The Authors. <i>Methods in Ecology and Evolution</i> published by John Wiley &amp; Sons Ltd on behalf of British Ecological Society.</copyright>
+<legalStatement type="creativeCommonsBy">
+<p>This is an open access article under the terms of the <link href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution</link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</p>
+</legalStatement>
+<eventGroup><event type="firstOnline" date="2024-05-02"/><event type="publishedOnlineFinalForm" date="2024-10-01"/><event type="xmlCreated" date="2024-04-08" agent="SPS"/><event type="manuscriptReceived" date="2024-02-26"/><event type="publishedOnlineEarlyUnpaginated" date="2024-05-02"/><event type="manuscriptAccepted" date="2024-03-11"/><event type="xmlConverted" agent="Converter:WML3G_To_WML3G version:6.5.4 mode:FullText,remove_FC" date="2025-03-20"/></eventGroup>
+<numberingGroup>
+<numbering type="pageFirst">1757</numbering>
+<numbering type="pageLast">1763</numbering>
+</numberingGroup>
+<correspondenceTo>
+<lineatedText>
+<line>
+<b>Correspondence</b>
+</line>
+<line>Natalie Cooper</line>
+<line>Email: <email>natalie.cooper@nhm.ac.uk</email></line>
+</lineatedText>
+</correspondenceTo>
+<subjectInfo>
+<subject href="http://entities.wiley.com/objects/BESED15">Ecoinformatics</subject>
+</subjectInfo>
+<selfCitationGroup xml:id="MEE314325-selfc-2010">
+<citation type="self" xml:id="MEE314325-cit-2001"><author><familyName>Cooper</familyName>, <givenNames>N.</givenNames></author>, <author><familyName>Clark</familyName>, <givenNames>A. T.</givenNames></author>, <author><familyName>Lecomte</familyName>, <givenNames>N.</givenNames></author>, <author><familyName>Qiao</familyName>, <givenNames>H.</givenNames></author>, &amp; <author><familyName>Ellison</familyName>, <givenNames>A. M.</givenNames></author> (<pubYear year="2024">2024</pubYear>). <articleTitle>Harnessing large language models for coding, teaching and inclusion to empower research in ecology and evolution</articleTitle>. <journalTitle>Methods in Ecology and Evolution</journalTitle>, <vol>15</vol>, <pageFirst>1757</pageFirst>–<pageLast>1763</pageLast>. <url href="https://doi.org/10.1111/2041-210X.14325">https://doi.org/10.1111/2041‐210X.14325</url></citation>
+</selfCitationGroup>
+<objectNameGroup>
+<objectName elementName="feature">BOX</objectName>
+</objectNameGroup>
+
+</publicationMeta>
+<contentMeta>
+<countGroup>
+<count number="0" type="figureTotal"/>
+<count number="0" type="tableTotal"/>
+<count number="6300" type="wordTotal"/>
+</countGroup>
+<titleGroup>
+<title type="main">Harnessing large language models for coding, teaching and inclusion to empower research in ecology and evolution</title>
+<title type="shortAuthors">Cooper et al.</title>
+</titleGroup>
+<creators>
+<creator affiliationRef="#mee314325-aff-0001" corresponding="yes" creatorRole="author" xml:id="mee314325-cr-0001">
+<idGroup>
+<id type="orcid" value="https://orcid.org/0000-0003-4919-8655"/>
+</idGroup>
+<personName>
+<givenNames>Natalie</givenNames>
+<familyName>Cooper</familyName>
+</personName>
+<contactDetails>
+<email>natalie.cooper@nhm.ac.uk</email>
+</contactDetails>
+</creator>
+<creator affiliationRef="#mee314325-aff-0002" creatorRole="author" xml:id="mee314325-cr-0002">
+<idGroup>
+<id type="orcid" value="https://orcid.org/0000-0002-8843-3278"/>
+</idGroup>
+<personName>
+<givenNames>Adam T.</givenNames>
+<familyName>Clark</familyName>
+</personName>
+</creator>
+<creator affiliationRef="#mee314325-aff-0003" creatorRole="author" xml:id="mee314325-cr-0003">
+<idGroup>
+<id type="orcid" value="https://orcid.org/0000-0002-8473-5375"/>
+</idGroup>
+<personName>
+<givenNames>Nicolas</givenNames>
+<familyName>Lecomte</familyName>
+</personName>
+</creator>
+<creator affiliationRef="#mee314325-aff-0004" creatorRole="author" xml:id="mee314325-cr-0004">
+<idGroup>
+<id type="orcid" value="https://orcid.org/0000-0002-5345-6234"/>
+</idGroup>
+<personName>
+<givenNames>Huijie</givenNames>
+<familyName>Qiao</familyName>
+</personName>
+</creator>
+<creator affiliationRef="#mee314325-aff-0005 #mee314325-aff-0006" creatorRole="author" xml:id="mee314325-cr-0005">
+<idGroup>
+<id type="orcid" value="https://orcid.org/0000-0003-4151-6081"/>
+</idGroup>
+<personName>
+<givenNames>Aaron M.</givenNames>
+<familyName>Ellison</familyName>
+</personName>
+</creator>
+</creators>
+<affiliationGroup>
+<affiliation countryCode="GB" type="organization" xml:id="mee314325-aff-0001">
+<orgName>Science Group, Natural History Museum London</orgName>
+<address>
+<city>London</city>
+<country>UK</country>
+</address>
+</affiliation>
+<affiliation countryCode="AT" type="organization" xml:id="mee314325-aff-0002">
+<orgName>Department of Biology, University of Graz</orgName>
+<address>
+<city>Graz</city>
+<country>Austria</country>
+</address>
+</affiliation>
+<affiliation countryCode="CA" type="organization" xml:id="mee314325-aff-0003">
+<orgDiv>Canada Research Chair in Polar and Boreal Ecology and Centre d'Études Nordiques, Department of Biology</orgDiv>
+<orgName>University of Moncton</orgName>
+<address>
+<city>Moncton</city>
+<countryPart>New Brunswick</countryPart>
+<country>Canada</country>
+</address>
+</affiliation>
+<affiliation countryCode="CN" type="organization" xml:id="mee314325-aff-0004">
+<orgDiv>Key Laboratory of Animal Ecology and Conservation Biology</orgDiv>
+<orgName>Institute of Zoology, Chinese Academy of Sciences</orgName>
+<address>
+<city>Beijing</city>
+<country>China</country>
+</address>
+</affiliation>
+<affiliation countryCode="US" type="organization" xml:id="mee314325-aff-0005">
+<orgName>Harvard University Herbaria, Harvard University</orgName>
+<address>
+<city>Cambridge</city>
+<countryPart>Massachusetts</countryPart>
+<country>USA</country>
+</address>
+</affiliation>
+<affiliation countryCode="US" type="organization" xml:id="mee314325-aff-0006">
+<orgName>Sound Solutions for Sustainable Science</orgName>
+<address>
+<city>Boston</city>
+<countryPart>Massachusetts</countryPart>
+<country>USA</country>
+</address>
+</affiliation>
+</affiliationGroup>
+<keywordGroup type="author" xml:lang="en">
+<keyword xml:id="mee314325-kwd-0001">artificial intelligence</keyword>
+<keyword xml:id="mee314325-kwd-0002">ChatGPT</keyword>
+<keyword xml:id="mee314325-kwd-0003">coding</keyword>
+<keyword xml:id="mee314325-kwd-0004">inclusion</keyword>
+<keyword xml:id="mee314325-kwd-0005">large language models</keyword>
+<keyword xml:id="mee314325-kwd-0006">teaching</keyword>
+</keywordGroup>
+<abstractGroup>
+<abstract type="main" xml:lang="en">
+<title type="main">Abstract</title>
+<p>
+<list style="1" xml:id="mee314325-list-0001">
+
+<listItem xml:id="mee314325-li-0001">Large language models (LLMs) are a type of artificial intelligence (AI) that can perform various natural language processing tasks. The adoption of LLMs has become increasingly prominent in scientific writing and analyses because of the availability of free applications such as ChatGPT. This increased use of LLMs not only raises concerns about academic integrity but also presents opportunities for the research community. Here we focus on the opportunities for using LLMs for coding in ecology and evolution. We discuss how LLMs can be used to generate, explain, comment, translate, debug, optimise and test code. We also highlight the importance of writing effective prompts and carefully evaluating the outputs of LLMs. In addition, we draft a possible road map for using such models inclusively and with integrity.</listItem>
+
+<listItem xml:id="mee314325-li-0002">LLMs can accelerate the coding process, especially for unfamiliar tasks, and free up time for higher level tasks and creative thinking while increasing efficiency and creative output. LLMs also enhance inclusion by accommodating individuals without coding skills, with limited access to education in coding, or for whom English is not their primary written or spoken language. However, code generated by LLMs is of variable quality and has issues related to mathematics, logic, non‐reproducibility and intellectual property; it can also include mistakes and approximations, especially in novel methods.</listItem>
+
+<listItem xml:id="mee314325-li-0003">We highlight the benefits of using LLMs to teach and learn coding, and advocate for guiding students in the appropriate use of AI tools for coding. Despite the ability to assign many coding tasks to LLMs, we also reaffirm the continued importance of teaching coding skills for interpreting LLM‐generated code and to develop critical thinking skills.</listItem>
+
+<listItem xml:id="mee314325-li-0004">As editors of MEE, we support—to a limited extent—the transparent, accountable and acknowledged use of LLMs and other AI tools in publications. If LLMs or comparable AI tools (excluding commonly used aids like spell‐checkers, Grammarly and Writefull) are used to produce the work described in a manuscript, there must be a clear statement to that effect in its Methods section, and the corresponding or senior author must take responsibility for any code (or text) generated by the AI platform.</listItem>
+</list>
+</p>
+</abstract>
+<abstract type="main" xml:lang="fr">
+<title type="main">Résumé</title>
+<p>
+<list style="1" xml:id="mee314325-list-0102">
+
+<listItem xml:id="mee314325-li-0105">Les grands modèles de langages (LLM) sont un type d'intelligence artificielle (IA) capable d'effectuer diverses tâches de traitement du langage naturel. L'adoption des LLM est devenue de plus en plus importante dans l'écriture et l'analyse scientifiques en raison de la disponibilité d'applications gratuites telles que ChatGPT. Cette utilisation accrue des LLM soulève des préoccupations en matière d'intégrité académique, mais présente également des opportunités pour la communauté de recherche. Ici, nous nous concentrons sur les opportunités d'utilisation des LLM pour le codage en écologie et en évolution. Nous discutons de la manière dont les LLM peuvent être utilisés pour générer, expliquer, commenter, traduire, corriger, optimiser et tester du code. Nous soulignons également l'importance de rédiger des requêtes efficaces et d'évaluer attentivement les sorties des LLM. De plus, nous élaborons une feuille de route possible vers l'utilisation inclusive et intègre de tels modèles.</listItem>
+
+<listItem xml:id="mee314325-li-0106">Les LLM peuvent accélérer le processus de codage, notamment dans le cas de tâches peu familières, libérant ainsi du temps pour des tâches de niveau supérieur comme la créativité tout en augmentant l'efficacité et la production de nouvelles idées. Les LLM renforcent également l'inclusion en permettant la participation active des individus qui ne savent peu ou pas coder et/ou qui ont un accès limité à l'éducation en codage. Cependant, le code généré par les LLM est de qualité variable et présente des problèmes liés aux mathématiques et à la logique, tout en créant des solutions peu ou pas reproduisables et pouvant infriger des droits de propriété intellectuelle; il peut aussi contenir des erreurs et des approximations, notamment lorsque cela touche à de nouvelles méthodes, ce qui est surtout le cas en recherche.</listItem>
+
+<listItem xml:id="mee314325-li-0107">Nous mettons en avant les avantages de l'utilisation des LLM afin d'enseigner et d'apprendre le codage, et plaidons en faveur de l'orientation des étudiants et des étudiantes dans l'utilisation appropriée des outils d'IA pour le codage. Bien que les LLM soient capables de gérer de nombreuses requettes de codage, nous réaffirmons également l'importance centrale de l'enseignement en techniques et création de codes afin d'interpréter ceux générés par les LLM et de développer des compétences en pensée critique.</listItem>
+
+<listItem xml:id="mee314325-li-0108">En tant qu'éditeurs de MEE, nous soutenons, dans une certaine mesure, l'utilisation transparente, responsable et reconnue des LLM et d'autres outils d'IA dans les publications. Si des LLM ou des outils d'IA comparables (à l'exclusion des aides couramment utilisées telles que les correcteurs orthographiques) sont utilisés pour produire le travail décrit dans un manuscrit, il doit y avoir une déclaration claire en ce sens dans la section Materiels et Méthodes, et l'auteur et l'auteure correspondant ou senior doit assumer la responsabilité de tout code (ou texte) généré par la plateforme d'IA utilisée.</listItem>
+</list>
+</p>
+</abstract>
+<abstract type="main" xml:lang="zh">
+<title type="main">摘要</title>
+<p>
+<list style="1" xml:id="mee314325-list-0201">
+
+<listItem xml:id="mee314325-li-0201">大语言模型 (Large language model, LLM) 是一种进行自然语言处理的人工智能(Artificial intelligence, AI)模型。由于ChatGPT等免费模型的大规模应用，LLM在学术写作和数据分析中的应用变得越来越重要。LLM的使用在给研究界提供了机遇的同时，也引起了人们对学术诚信的担忧。在这里，我们重点关注LLM在生态和进化生物学中的应用。我们讨论如何使用LLM来生成、解释、注释、翻译、调试、优化和测试代码。我们还强调了撰写有效注释和仔细评估LLM结果的重要性。此外，我们还起草了一份可行的路线图，以包容且诚实的方式使用这类模型。</listItem>
+
+<listItem xml:id="mee314325-li-0202">LLM可以简化编程过程，特别是对于不熟悉的任务，可以为高阶任务和创造性思维腾出时间和精力，提高效率和创造性产出。LLM可以帮助那些没有编程技能并没有机会学习编程，或非英语母语的研究者。然而，LLM生成的代码质量参差不齐，且存在数学、逻辑、不可复现或知识产权相关的问题。它们还可能包含错误和近似解决方案，特别是在新方法中。</listItem>
+
+<listItem xml:id="mee314325-li-0203">我们强调使用LLM教学和学习编程的好处，并倡导指导学生正确使用人工智能工具进行编程。尽管能够使用LLM完成很多编程任务，但我们依旧强调教授编程技能以解释LLM生成的代码及培养批判性思维能力的重要性。</listItem>
+
+<listItem xml:id="mee314325-li-0204">作为MEE的编辑，我们在有限的范围内支持在出版物中透明、负责任和公开地使用LLM及其它人工智能工具。如果LLM或类似的人工智能工具(不包括拼写检查器、Grammarly和Writefull等常用辅助工具)用于完成稿件中撰写的工作，则必须在其方法部分中有明确的说明，且通讯作者或主要作者必须对人工智能平台生成的任何代码(或文本)负责。</listItem>
+</list>
+</p>
+</abstract>
+</abstractGroup>
+</contentMeta>
+<noteGroup xml:id="mee314325-ntgp-0001">
+<note numbered="no" xml:id="mee314325-note-0101">
+<p><b>Handling Editor:</b> Bob O'Hara</p>
+</note>
+</noteGroup>
+</header>
+<body>[REDACTED]</body>
+</component>

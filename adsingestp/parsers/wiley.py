@@ -133,7 +133,8 @@ class WileyParser(BaseBeautifulSoupParser):
 
         if self.content_meta.find("abstractGroup"):
             for a in self.content_meta.find("abstractGroup").find_all("abstract"):
-                if a["type"] == "main":
+                lang = a.get("xml:lang", "en")
+                if a["type"] == "main" and lang == "en":
                     self.base_metadata["abstract"] = self._clean_output(
                         self._detag(a, self.HTML_TAGSET["abstract"]).strip()
                     )
