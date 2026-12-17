@@ -127,13 +127,14 @@ class WileyParser(BaseBeautifulSoupParser):
     def _parse_title_abstract(self):
         if self.content_meta.find("titleGroup"):
             for t in self.content_meta.find("titleGroup").find_all("title"):
-                if t["type"] == "main" and t["xml:lang"] == "en":
+                if t["type"] == "main":
                     self.base_metadata["title"] = self._detag(t, self.HTML_TAGSET["title"]).strip()
         # TODO subtitles?
 
         if self.content_meta.find("abstractGroup"):
             for a in self.content_meta.find("abstractGroup").find_all("abstract"):
-                if a["type"] == "main":
+                lang = a.get("xml:lang", "en")
+                if a["type"] == "main" and lang == "en":
                     self.base_metadata["abstract"] = self._clean_output(
                         self._detag(a, self.HTML_TAGSET["abstract"]).strip()
                     )
