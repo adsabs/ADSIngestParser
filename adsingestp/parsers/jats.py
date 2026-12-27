@@ -1,7 +1,6 @@
 import logging
 import re
 from collections import OrderedDict
-from copy import copy
 
 import bs4
 import validators
@@ -280,6 +279,47 @@ class JATSAffils(object):
                 else:
                     auth["orcid"] = ""
 
+    def _extract_members(self, container, collab):
+        """Detach one level of members, leaving each member's own subtree intact."""
+        # A recursive find_all("contrib") also returns grandchildren. Destroying
+        # their parent invalidates them before their turn in the parser.
+        for child in container.find_all(recursive=False):
+            if child.name == "contrib":
+                yield child.extract()
+            elif child.name == "collab" and child is not collab:
+                # Some publishers nest a collaboration without a contrib wrapper.
+                member = bs4.Tag(name="contrib")
+                member.append(child.extract())
+                yield member
+            else:
+                yield from self._extract_members(child, collab)
+
+    def _iter_contribs(self, contribs):
+        """Yield contributors in document order with their nearest collaboration."""
+        pending = [(node, None) for node in reversed(contribs)]
+        while pending:
+            contrib, inherited = pending.pop()
+            collab = contrib.find(["collab", "collab-name"])
+            if collab and collab.find_parent("contrib") is not contrib:
+                collab = None
+
+            name = inherited
+            if collab or inherited is not None:
+                members = list(self._extract_members(contrib, collab))
+                if collab:
+                    # Read the group's label only after removing its members:
+                    # a member's affiliation can also contain an institution.
+                    label = collab.find("institution", recursive=False) or collab
+                    text = "".join(
+                        part.get_text()
+                        for part in label.contents
+                        if part.name not in ("xref", "address", "contrib-group", "aff")
+                    )
+                    name = text.strip() or inherited
+                pending.extend((member, name) for member in reversed(members))
+
+            yield contrib, collab, name
+
     def parse(self, article_metadata):
         """
         Parses author affiliation from BeautifulSoup object
@@ -288,15 +328,23 @@ class JATSAffils(object):
         """
         article_metadata = self._decompose(soup=article_metadata, tag="label")
 
-        art_contrib_groups = []
-        if article_metadata.find("contrib-group"):
-            art_contrib_groups = article_metadata.find_all("contrib-group")
+        art_contrib_groups = article_metadata.find_all("contrib-group")
+        # Keep group-level affiliation targets available for global xref matching.
+        # Otherwise a parent collaboration consumes them as its own inline aff.
+        for group in art_contrib_groups:
+            if group.find_parent("contrib"):
+                for aff in group.find_all("aff", id=True, recursive=False):
+                    article_metadata.append(aff.extract())
 
         authors_out = []
         contribs_out = []
+        authors_by_id = {}
 
         # JATS puts author data in <contrib-group>, giving individual authors in each <contrib>
         for art_group in art_contrib_groups:
+            if art_group.decomposed:
+                # A nested group already processed with its parent collaboration.
+                continue
             art_contrib_group = art_group.extract()
 
             contribs_raw = art_contrib_group.find_all("contrib", recursive=False)
@@ -305,142 +353,40 @@ class JATSAffils(object):
 
             num_contribs = len(contribs_raw)
 
-            # extract <contrib> from each <contrib-group>
-            for idx, contrib in enumerate(contribs_raw):
-                # note: IOP, APS get affil data within each contrib block,
-                #       OUP, AIP, Springer, etc get them via xrefs.
+            for contrib, collab, collab_name in self._iter_contribs(contribs_raw):
+                # Springer may list members by reference to a preceding author.
+                if collab_name and not collab and contrib.has_attr("rid"):
+                    if contrib["rid"] in authors_by_id:
+                        authors_by_id[contrib["rid"]]["collab"] = collab_name
+                    continue
+
                 auth = {}
-                # cycle through <contrib> to check if a <collab> is listed in the same level as an author an has multiple authors nested under it;
-                # targeted for Springer
+                if collab and collab_name:
+                    institution = collab.find("institution", recursive=False)
+                    address = (institution or collab).find("address")
+                    self.collab = {
+                        "collab": collab_name,
+                        "aff": [address.get_text()] if address else [],
+                        "affid": [],
+                        "xaff": [],
+                        "xemail": [],
+                        "email": [],
+                        "corresp": False,
+                        "rid": None,
+                        "surname": "",
+                        "given": "",
+                        "prefix": "",
+                        "suffix": "",
+                        "native_lang": "",
+                        "orcid": "",
+                    }
+                    if self.collab not in authors_out:
+                        authors_out.append(self.collab)
 
-                if contrib.find("collab") or contrib.find("collab-name"):
-                    # Springer collab info for nested authors is given as <institution>
-                    if contrib.find("collab"):
-                        if contrib.find("collab").find("institution"):
-                            collab = contrib.find("collab").find("institution")
-                        else:
-                            collab = contrib.find("collab")
-                    else:
-                        collab = contrib.find("collab-name")
-
-                    # This is checking if a collaboration is listed as an author
-                    if collab:
-                        if type(collab.contents[0].get_text()) == str:
-                            collab_name = collab.contents[0].get_text().strip()
-                        else:
-                            collab_name = collab.get_text().strip()
-
-                        if collab.find("address"):
-                            collab_affil = collab.find("address").get_text()
-                        else:
-                            collab_affil = []
-
-                        self.collab = {
-                            "collab": collab_name,
-                            "aff": collab_affil,
-                            "affid": [],
-                            "xaff": [],
-                            "xemail": [],
-                            "email": [],
-                            "corresp": False,
-                            "rid": None,
-                            "surname": "",
-                            "given": "",
-                            "prefix": "",
-                            "suffix": "",
-                            "native_lang": "",
-                            "orcid": "",
-                        }
-
-                    if self.collab:
-                        # add collab in the correct author position
-                        if self.collab not in authors_out:
-                            authors_out.append(self.collab)
-
-                    # find nested collab authors and unnest them
-                    collab_contribs = collab.find_all("contrib")
-                    nested_contribs = []
-                    for ncontrib in collab_contribs:
-                        if ncontrib:
-                            nested_contribs.append(copy(ncontrib))
-                            ncontrib.decompose()
-
-                    if not nested_contribs:
-                        nested_contribs = contrib.find_all("contrib")
-
-                    nested_idx = idx + 1
-                    for nested_contrib in nested_contribs:
-                        if "rid" in nested_contrib.attrs:
-                            rid_match = next(
-                                (
-                                    (rid_ndx, author)
-                                    for rid_ndx, author in enumerate(authors_out)
-                                    if author.get("rid") == nested_contrib["rid"]
-                                ),
-                                None,
-                            )
-                            if rid_match:
-                                author_tmp = rid_match[1]
-                                if contrib.find("collab").find("institution", None):
-                                    author_tmp["collab"] = (
-                                        contrib.find("collab").find("institution").get_text()
-                                    )
-                                    authors_out[rid_match[0]] = author_tmp
-                        else:
-                            # add new collab tag to each unnested author
-                            if contrib.find("collab") and contrib.find("collab").find(
-                                "institution"
-                            ):
-                                collab_text = (
-                                    contrib.find("collab").find("institution").decode_contents()
-                                )
-                            elif collab_name:
-                                collab_text = collab_name
-                            else:
-                                collab_text = None
-                            if collab_text:
-                                collabtag_string = "<collab>" + collab_text + "</collab>"
-                                collabtag = bs4.BeautifulSoup(collabtag_string, "xml").collab
-
-                            if not collabtag:
-                                collabtag = "ALLAUTH"
-
-                            if collabtag:
-                                nested_contrib.insert(0, collabtag)
-                                contribs_raw.insert(nested_idx, nested_contrib.extract())
-                                nested_idx += 1
-
-                # check if collabtag is present in the author author attributes
-                collab = contrib.find("collab")
-
-                if collab:
-                    if type(collab.contents[0].get_text()) == str:
-                        collab_name = collab.contents[0].get_text().strip()
-                    else:
-                        collab_name = collab.get_text().strip()
-
-                    if collab.find("address"):
-                        collab_affil = collab.find("address").get_text()
-                    else:
-                        collab_affil = ""
-
-                    if not self.collab:
-                        self.collab = {
-                            "collab": collab_name,
-                            "aff": collab_affil,
-                            "affid": [],
-                            "xaff": [],
-                            "xemail": [],
-                            "email": [],
-                            "corresp": False,
-                            "rid": None,
-                            "surname": "",
-                            "given": "",
-                            "prefix": "",
-                            "suffix": "",
-                            "native_lang": "",
-                            "orcid": "",
-                        }
+                    # Preserve a separate affiliation/contact record for Springer
+                    # and the contributor role of standalone collab-name tags.
+                    if institution or collab.name == "collab-name":
+                        collab_name = None
 
                 l_correspondent = False
                 if contrib.get("corresp", None) == "yes":
@@ -592,11 +538,18 @@ class JATSAffils(object):
                 auth["xemail"] = xref_email
                 auth["orcid"] = orcid_out
                 auth["email"] = email_list
+
+                # A group without personal metadata already has its own entry.
+                if (
+                    collab
+                    and not any(auth.values())
+                    and contrib.get("contrib-type", "author") == "author"
+                ):
+                    continue
                 auth["rid"] = contrib.get("id", None)
 
-                # this is a list of author dicts
                 if auth:
-                    if collab:
+                    if collab_name:
                         auth["collab"] = collab_name
 
                     # Check if author is a duplicate of a collaboration
@@ -611,6 +564,8 @@ class JATSAffils(object):
 
                     if contrib.get("contrib-type", "author") == "author":
                         authors_out.append(auth)
+                        if auth["rid"]:
+                            authors_by_id[auth["rid"]] = auth
                         default_key = "ALLAUTH"
                     else:
                         if contrib.find("role"):
@@ -621,10 +576,6 @@ class JATSAffils(object):
                         contribs_out.append(auth)
                         default_key = "ALLCONTRIB"
                 contrib.decompose()
-
-            if self.collab:
-                if self.collab not in authors_out:
-                    authors_out.append(self.collab)
 
             # special case: affs defined in contrib-group, but not in individual contrib
             if art_contrib_group:
