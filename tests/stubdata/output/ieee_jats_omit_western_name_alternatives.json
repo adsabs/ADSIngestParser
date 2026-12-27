@@ -129,6 +129,14 @@
     {
       "Identifier": "TIM-24-03941",
       "attribute": "manuscript"
+    },
+    {
+      "Identifier": "4509808",
+      "attribute": "arnumber"
+    },
+    {
+      "Identifier": "10729271",
+      "attribute": "xplore-article-id"
     }
   ],
   "recordData": {

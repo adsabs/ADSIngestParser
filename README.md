@@ -13,6 +13,10 @@
 
 ADSIngestParser is a library used to parse publisher-provided files, in well-structured XML or other formats, into our own data model, defined by the [ingest_data_model](https://github.com/adsabs/ingest_data_model). The output is a dictionary.
 
+For IEEE JATS records, `JATSParser` includes both `arnumber` and `xplore-article-id`
+in `publisherIDs` when present. Each identifier retains its original type and
+value. These identifiers do not replace the page numbers.
+
 Example usage, with the arXiv parser:
 ```
 from adsingestp.parsers import arxiv
