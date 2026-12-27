@@ -1113,33 +1113,27 @@ class JATSParser(BaseBeautifulSoupParser):
                 logger.warning("No DOI for erratum: %s", related)
 
     def _parse_ids(self):
+        """Collect DOI, publisher IDs (including IEEE article numbers), and preprints."""
         self.base_metadata["ids"] = {}
 
-        ids = self.article_meta.find_all("article-id")
+        ids = self.article_meta.find_all(["article-id", "xplore-article-id"])
 
         self.base_metadata["ids"]["pub-id"] = []
         for d in ids:
-            id_type = d.get("pub-id-type", "")
-            # DOI
+            # IEEE encodes the Xplore ID in a separate element, not a pub-id-type.
+            id_type = d.name if d.name == "xplore-article-id" else d.get("pub-id-type", "")
             if id_type == "doi":
                 self.base_metadata["ids"]["doi"] = self._detag(d, [])
-
-            # publisher ID
-            if id_type == "publisher-id":
+            elif id_type in (
+                "publisher-id",
+                "manuscript",
+                "url",
+                "other",
+                "arnumber",
+                "xplore-article-id",
+            ):
                 self.base_metadata["ids"]["pub-id"].append(
-                    {"attribute": "publisher-id", "Identifier": self._detag(d, [])}
-                )
-            elif id_type == "manuscript":
-                self.base_metadata["ids"]["pub-id"].append(
-                    {"attribute": "manuscript", "Identifier": self._detag(d, [])}
-                )
-            elif id_type == "url":
-                self.base_metadata["ids"]["pub-id"].append(
-                    {"attribute": "url", "Identifier": self._detag(d, [])}
-                )
-            elif id_type == "other":
-                self.base_metadata["ids"]["pub-id"].append(
-                    {"attribute": "other", "Identifier": self._detag(d, [])}
+                    {"attribute": id_type, "Identifier": self._detag(d, [])}
                 )
 
         # Arxiv Preprint
