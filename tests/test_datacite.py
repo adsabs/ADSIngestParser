@@ -5,6 +5,7 @@ import unittest
 
 from adsingestschema import ads_schema_validator
 
+from adsingestp.ingest_exceptions import MissingTitleException
 from adsingestp.parsers import datacite
 
 TIMESTAMP_FMT = "%Y-%m-%dT%H:%M:%S.%fZ"
@@ -34,6 +35,11 @@ class TestDatacite(unittest.TestCase):
                 '<title>Untagged</title><title xml:lang="en">Stars</title>',
                 {"textEnglish": "Stars"},
             ),
+            ('<title>Stars</title><title xml:lang="en">  </title>', {"textEnglish": "Stars"}),
+            (
+                '<title xml:lang="fr"/><title xml:lang="de">Sterne</title>',
+                {"textNative": "Sterne", "langNative": "de"},
+            ),
         ]
         for titles, expected in cases:
             with self.subTest(titles=titles):
@@ -45,6 +51,11 @@ class TestDatacite(unittest.TestCase):
                 parsed = parser.parse(xml.encode("utf-8"))
                 ads_schema_validator().validate(parsed)
                 self.assertEqual(parsed["title"], expected)
+
+    def test_blank_title(self):
+        xml = b"<resource><titles><title>  </title></titles></resource>"
+        with self.assertRaises(MissingTitleException):
+            datacite.DataciteParser().parse(xml)
 
     def test_datacite(self):
         filenames = [

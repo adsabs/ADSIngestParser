@@ -123,7 +123,9 @@ class DataciteParser(BaseBeautifulSoupParser):
             # titleType is only present for subtitles and alternate titles, not the primary title
             type_attr = t.get("titleType", "")
             if not type_attr:
-                titles[title_attr.lower()] = self._clean_output(t.get_text())
+                text = self._clean_output(t.get_text())
+                if text:
+                    titles[title_attr.lower()] = text
             if type_attr == "Subtitle":
                 self.base_metadata["subtitle"] = self._detag(
                     self._clean_output(t.get_text()), self.HTML_TAGSET["title"]
