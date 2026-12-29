@@ -123,31 +123,27 @@ class DataciteParser(BaseBeautifulSoupParser):
             # titleType is only present for subtitles and alternate titles, not the primary title
             type_attr = t.get("titleType", "")
             if not type_attr:
-                titles[title_attr.lower()] = self._clean_output(t.get_text())
+                text = self._clean_output(t.get_text())
+                if text:
+                    titles[title_attr.lower()] = text
             if type_attr == "Subtitle":
                 self.base_metadata["subtitle"] = self._detag(
                     self._clean_output(t.get_text()), self.HTML_TAGSET["title"]
                 )
         if not titles:
             raise MissingTitleException("No title found")
-        # we use the English title as the main one, then add any foreign ones
-        # there are several options for "English" in this schema, so check for all of them (lowercase forms).  If no language specified (key is ""), assume English.
-        en_key = list({"en", "en-us", ""} & set(titles.keys()))[0]
-        self.base_metadata["title"] = self._detag(
-            self._clean_output(titles.pop(en_key)), self.HTML_TAGSET["title"]
-        )
-        title_foreign = []
-        lang_foreign = []
-        for tkey in titles:
-            title_foreign.append(titles[tkey])
-            lang_foreign.append(tkey)
+        # Prefer an explicit English title (including regional tags) over an untagged one.
+        english = [lang for lang in titles if lang.partition("-")[0] == "en"]
+        en_key = english[0] if english else ""
+        if en_key in titles:
+            self.base_metadata["title"] = self._detag(titles[en_key], self.HTML_TAGSET["title"])
 
-        # the data model only takes a single foreign-language title; will need to adjust if more are required
-        if title_foreign:
-            self.base_metadata["title_native"] = self._detag(
-                self._clean_output(title_foreign[0]), self.HTML_TAGSET["title"]
-            )
-            self.base_metadata["lang_native"] = lang_foreign[0]
+        # The schema accepts one native title, even when there is no English title.
+        for lang, title in titles.items():
+            if lang and lang not in english:
+                self.base_metadata["title_native"] = self._detag(title, self.HTML_TAGSET["title"])
+                self.base_metadata["lang_native"] = lang
+                break
 
         # abstract, references are all in the "descriptions" section
         # as of version 3.1 of datacite schema, "References" is not an
@@ -299,6 +295,7 @@ class DataciteParser(BaseBeautifulSoupParser):
         # if schema not in self.DC_SCHEMAS:
         #    raise WrongSchemaException('Unexpected XML schema "%s"' % schema)
 
+        self.base_metadata = {}
         self._parse_contrib(author=True)
         self._parse_contrib(author=False)
         self._parse_title_abstract()
