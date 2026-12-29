@@ -17,6 +17,35 @@ class TestDatacite(unittest.TestCase):
         self.outputdir = os.path.join(stubdata_dir, "output")
         self.maxDiff = None
 
+    def test_title_languages(self):
+        parser = datacite.DataciteParser()
+        cases = [
+            ("<title>Stars</title>", {"textEnglish": "Stars"}),
+            (
+                '<title xml:lang="fr">Les étoiles</title>',
+                {"textNative": "Les étoiles", "langNative": "fr"},
+            ),
+            (
+                '<title xml:lang="fr">Les étoiles</title><title xml:lang="en-GB">Stars</title>',
+                {"textEnglish": "Stars", "textNative": "Les étoiles", "langNative": "fr"},
+            ),
+            ('<title xml:lang="en-GB">Stars</title>', {"textEnglish": "Stars"}),
+            (
+                '<title>Untagged</title><title xml:lang="en">Stars</title>',
+                {"textEnglish": "Stars"},
+            ),
+        ]
+        for titles, expected in cases:
+            with self.subTest(titles=titles):
+                xml = f"""<resource>
+                    <titles>{titles}</titles>
+                    <publisher>Example</publisher>
+                    <publicationYear>2024</publicationYear>
+                </resource>"""
+                parsed = parser.parse(xml.encode("utf-8"))
+                ads_schema_validator().validate(parsed)
+                self.assertEqual(parsed["title"], expected)
+
     def test_datacite(self):
         filenames = [
             "datacite_schema4.1_example-full",
