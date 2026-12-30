@@ -1030,7 +1030,28 @@ class JATSParser(BaseBeautifulSoupParser):
             conf_date = self._remove_latex(event_meta.find("conf-date", ""))
             self.base_metadata["conf_date"] = self._detag(conf_date, [])
 
-    def _parse_pub(self):
+    def _parse_book_series(self, article_type):
+        """Keep the book and series titles for chapters published in a serial."""
+        issue_title = self.article_meta.find("issue-title", recursive=False)
+        series_title = self.base_metadata.get("publication")
+        if not issue_title or not series_title or self.article_meta.find("conference"):
+            return
+
+        # Special issues can have both a title and an ISBN. Geological Society
+        # chapters are tagged as research articles but carry a chapter number.
+        if article_type == "research-article":
+            title = self.base_metadata.get("title", "")
+            if not re.match(r"chapter\s+\d+\b", title, re.IGNORECASE):
+                return
+        elif article_type not in ("book-chapter", "chapter"):
+            return
+
+        book_title = self._detag(self._remove_latex(issue_title), [])
+        if book_title and book_title != series_title:
+            self.base_metadata["series_title"] = series_title
+            self.base_metadata["publication"] = book_title
+
+    def _parse_pub(self, article_type=None):
         journal = None
         if self.journal_meta.find("journal-title-group") and self.journal_meta.find(
             "journal-title-group"
@@ -1072,15 +1093,21 @@ class JATSParser(BaseBeautifulSoupParser):
 
         isbn_all = self.article_meta.find_all("isbn")
         isbns = []
+        has_book_isbn = False
         for i in isbn_all:
             content_type = None
             if i.get("content-type", ""):
                 content_type = i.get("content-type")
             elif i.get("publication-format", ""):
                 content_type = i.get("publication-format")
-            isbns.append({"type": content_type, "isbn_str": self._detag(i, [])})
+            isbn = self._detag(i, [])
+            isbns.append({"type": content_type, "isbn_str": isbn})
+            if i.parent is self.article_meta and isbn and content_type != "conf-proc":
+                has_book_isbn = True
 
         self.base_metadata["isbn"] = isbns
+        if has_book_isbn and journal and journal.name == "journal-title":
+            self._parse_book_series(article_type)
 
     def _parse_related(self):
         # Related article data, especially corrections and errata
@@ -1365,6 +1392,7 @@ class JATSParser(BaseBeautifulSoupParser):
         if front_meta is None:
             raise XmlLoadException("No <front> or <conf-front> element found")
 
+        self.base_metadata = {}
         self.back_meta = document.back
 
         # If a journal
@@ -1406,7 +1434,7 @@ class JATSParser(BaseBeautifulSoupParser):
         if self.article_meta.find("conference"):
             self._parse_conference()
 
-        self._parse_pub()
+        self._parse_pub(document.get("article-type"))
         self._parse_related()
         self._parse_ids()
         self._parse_pubdate()

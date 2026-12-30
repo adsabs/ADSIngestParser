@@ -148,6 +148,43 @@ class TestJATS(unittest.TestCase):
             parsed["recordData"]["parsedTime"] = ""
             self.assertEqual(parsed, output_data)
 
+    def test_issue_title_as_book_title(self):
+        isbn = "<isbn>978-1-78620-464-6</isbn>"
+        conference = "<conference><conf-name>Meeting</conf-name></conference>"
+        proceedings = '<isbn content-type="conf-proc">978-1-78620-464-6</isbn>'
+        proceedings_format = proceedings.replace("content-type", "publication-format")
+        cases = [
+            ("book-chapter", "Introduction", isbn, "Volume title"),
+            ("research-article", "Article", isbn, "Journal"),
+            ("research-article", "Chapter 1", "", "Journal"),
+            ("research-article", "Chapter 1", isbn + conference, "Journal"),
+            ("research-article", "Chapter 1", proceedings, "Journal"),
+            ("research-article", "Chapter 1", proceedings_format, "Journal"),
+            ("proceedings", "Chapter 1", isbn, "Journal"),
+            ("book-review", "Chapter 1", isbn, "Journal"),
+        ]
+        # Reusing the parser must not carry the previous book series forward.
+        parser = jats.JATSParser()
+        for article_type, title, metadata, expected in cases:
+            with self.subTest(article_type=article_type, title=title, metadata=metadata):
+                xml = f"""<article article-type="{article_type}"><front>
+                    <journal-meta><journal-title>Journal</journal-title></journal-meta>
+                    <article-meta>
+                        <title-group><article-title>{title}</article-title></title-group>
+                        <pub-date pub-type="ppub"><year>2020</year></pub-date>
+                        <issue-title>Volume <italic>title</italic></issue-title>
+                        {metadata}
+                    </article-meta>
+                </front></article>"""
+                parsed = parser.parse(xml)
+                ads_schema_validator().validate(parsed)
+                publication = parsed["publication"]
+                self.assertEqual(publication["pubName"], expected)
+                if expected == "Journal":
+                    self.assertNotIn("bookSeries", publication)
+                else:
+                    self.assertEqual(publication["bookSeries"]["seriesName"], "Journal")
+
     def test_jats_lxml(self):
         # test parsing with BeautifulSoup parser='lxml'
         filenames = [

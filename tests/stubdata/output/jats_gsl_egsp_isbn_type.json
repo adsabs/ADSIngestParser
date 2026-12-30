@@ -80,8 +80,11 @@
         "pubtype": "epub"
       }
     ],
+    "bookSeries": {
+      "seriesName": "Geological Society, London, Engineering Geology Special Publications"
+    },
     "issueNum": "1",
-    "pubName": "Geological Society, London, Engineering Geology Special Publications",
+    "pubName": "Geological Hazards in the UK: Their Occurrence, Monitoring and Mitigation \u2013 Engineering Group Working Party Report",
     "pubYear": "2020",
     "publisher": "The Geological Society of London",
     "volumeNum": "29"
