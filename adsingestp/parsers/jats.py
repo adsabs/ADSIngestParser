@@ -1082,8 +1082,25 @@ class JATSParser(BaseBeautifulSoupParser):
 
         self.base_metadata["isbn"] = isbns
 
+    @staticmethod
+    def _related_catalog_doi(obj):
+        """Read a DOI from a JATS related-object marked as a dataset or catalog."""
+        kind = obj.get("object-type") or obj.get("content-type", "")
+        if kind.strip().lower() not in ("catalog", "dataset"):
+            return None
+
+        for attr in ("object-id", "xlink:href"):
+            match = re.fullmatch(
+                r"(?:https?://(?:dx\.)?doi\.org/|doi:\s*)?(10\.\d{4,9}/\S+)",
+                obj.get(attr, "").strip(),
+                re.IGNORECASE,
+            )
+            if match:
+                return match.group(1)
+        return None
+
     def _parse_related(self):
-        # Related article data, especially corrections and errata
+        """Collect errata and related catalog DOIs from article metadata."""
 
         related = self.article_meta.find_all("related-article")
         relateddoi = ""
@@ -1111,6 +1128,15 @@ class JATSParser(BaseBeautifulSoupParser):
                 ]
             else:
                 logger.warning("No DOI for erratum: %s", related)
+
+        seen = set()
+        for obj in self.article_meta.find_all("related-object"):
+            doi = self._related_catalog_doi(obj)
+            if doi and doi.casefold() not in seen:
+                seen.add(doi.casefold())
+                self.base_metadata.setdefault("relatedto", []).append(
+                    {"relationship": "catalog", "id": doi}
+                )
 
     def _parse_ids(self):
         self.base_metadata["ids"] = {}

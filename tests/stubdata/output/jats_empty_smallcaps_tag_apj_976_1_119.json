@@ -482,6 +482,12 @@
     "<ref id=\"apjad7f4cbib128\"><element-citation publication-type=\"journal\" xlink:type=\"simple\"><person-group person-group-type=\"author\"> <name name-style=\"western\"><surname>York</surname><given-names>D. G.</given-names></name> <name name-style=\"western\"><surname>Adelman</surname><given-names>J.</given-names></name> <name name-style=\"western\"><surname>Anderson</surname><given-names>J. E. J.</given-names></name> </person-group><year>2000</year><source>AJ</source><volume>120</volume><fpage>1579</fpage><pub-id pub-id-type=\"other\" specific-use=\"ads\">2000AJ....120.1579Y</pub-id><pub-id pub-id-type=\"doi\">10.1086/301513</pub-id></element-citation></ref>",
     "<ref id=\"apjad7f4cbib129\"><element-citation publication-type=\"preprint\" xlink:type=\"simple\"><person-group person-group-type=\"author\"> <name name-style=\"western\"><surname>Yuan</surname><given-names>S.</given-names></name> <name name-style=\"western\"><surname>Wechsler</surname><given-names>R. H.</given-names></name> <name name-style=\"western\"><surname>Wang</surname><given-names>Y.</given-names></name> <etal/> </person-group><year>2023</year><comment>arXiv:<ext-link ext-link-type=\"arxiv\" xlink:href=\"http://arxiv.org/abs/2310.09329\" xlink:type=\"simple\">2310.09329</ext-link> </comment><pub-id pub-id-type=\"other\" specific-use=\"ads\">2023arXiv231009329Y</pub-id></element-citation></ref>"
   ],
+  "relatedTo": [
+    {
+      "relatedDocID": "10.17909/jmnk-ky62",
+      "relationship": "catalog"
+    }
+  ],
   "title": {
     "textEnglish": "The SAGA Survey. V. Modeling Satellite Systems around Milky Way\u2013Mass Galaxies with Updated UNIVERSEMACHINE"
   }

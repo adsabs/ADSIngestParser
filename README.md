@@ -65,6 +65,11 @@ Parsers that handle XML source files should use BeautifulSoup to handle initial 
 
 The BS parser is generally `lxml-xml`, but this can be changed as needed.
 
+The JATS parser maps `related-object` elements marked as `dataset` or `catalog`
+in article metadata to `catalog` entries in `relatedTo`. It reads the DOI from
+`object-id` or `xlink:href` and keeps the first occurrence of each DOI alongside
+any existing erratum link.
+
 ### Author name parsing
 Many of the parsers utilize the `utils.AuthorNames.parse` method to parse a single raw author name string into a structured name dictionary. Use this method for author name parsing unless something more comprehensive is required.
 

@@ -148,6 +148,35 @@ class TestJATS(unittest.TestCase):
             parsed["recordData"]["parsedTime"] = ""
             self.assertEqual(parsed, output_data)
 
+    def test_related_catalogs_preserve_errata(self):
+        xml = b"""<article xmlns:xlink="http://www.w3.org/1999/xlink">
+          <front>
+            <journal-meta><journal-title-group><journal-title>Example</journal-title>
+            </journal-title-group></journal-meta>
+            <article-meta>
+              <title-group><article-title>Correction</article-title></title-group>
+              <related-article related-article-type="corrected-article"
+                               xlink:href="https://doi.org/10.1234/original"/>
+              <related-object content-type="dataset" object-id="10.5281/zenodo.10061349"/>
+              <related-object content-type="dataset"
+                              object-id="https://doi.org/10.5281/ZENODO.10061349"/>
+              <related-object object-type="catalog" object-id="local-id"
+                              xlink:href="https://doi.org/10.1234/MoreData"/>
+              <related-object content-type="dataset" object-id="https://example.org/data"/>
+              <related-object object-type="figure" object-id="10.1234/figure"/>
+            </article-meta>
+          </front>
+        </article>"""
+        parsed = jats.JATSParser().parse(xml)
+        self.assertEqual(
+            parsed["relatedTo"],
+            [
+                {"relationship": "errata", "relatedDocID": "10.1234/original"},
+                {"relationship": "catalog", "relatedDocID": "10.5281/zenodo.10061349"},
+                {"relationship": "catalog", "relatedDocID": "10.1234/MoreData"},
+            ],
+        )
+
     def test_jats_lxml(self):
         # test parsing with BeautifulSoup parser='lxml'
         filenames = [
