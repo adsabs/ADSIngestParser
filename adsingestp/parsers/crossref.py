@@ -245,10 +245,59 @@ class CrossrefParser(BaseBeautifulSoupParser):
                 self.record_meta.find("abstract").get_text()
             )
 
+    def _parse_dissertation(self):
+        """Map the awarding institution, degree and approval date of a thesis."""
+        degree_tag = self.record_meta.find("degree")
+        degree = degree_tag.get_text(strip=True).lower() if degree_tag else ""
+        degree = re.sub(r"[.\s]", "", degree)
+        if degree in {"phd", "doctorofphilosophy", "dphil"}:
+            self.base_metadata["doctype"] = "phdthesis"
+        elif degree in {"ma", "ms", "msc", "mphil"} or degree.startswith("masterof"):
+            self.base_metadata["doctype"] = "mastersthesis"
+        else:
+            self.base_metadata["doctype"] = "misc"
+
+        institutions = self.record_meta.find_all("institution", recursive=False)
+        names = [i.find("institution_name") for i in institutions]
+        self.base_metadata["publisher"] = "; ".join(n.get_text(strip=True) for n in names if n)
+        approval = self.record_meta.find("approval_date")
+        if approval:
+            self.base_metadata["pubdate_other"] = [
+                {"type": "approval", "date": self._get_date(approval)}
+            ]
+        self.base_metadata["isbn"] = self._get_isbn(self.record_meta.find_all("isbn"))
+
+    def _parse_component(self, container):
+        """Select one stand-alone component without borrowing metadata from its parent."""
+        component_list = container.find("component_list", recursive=False)
+        components = (
+            component_list.find_all("component", recursive=False) if component_list else []
+        )
+        if not components:
+            raise WrongSchemaException("No component found in Crossref sa_component")
+        if len(components) > 1:
+            raise TooManyDocumentsException("Expected a single stand-alone component")
+        self.record_meta = components[0]
+        doi_data = self.record_meta.find("doi_data")
+        if not doi_data or not doi_data.find("doi") or not doi_data.doi.get_text(strip=True):
+            raise WrongSchemaException("Stand-alone component has no DOI")
+
+        self.base_metadata["doctype"] = "misc"
+        description = self.record_meta.find("description")
+        if description:
+            key = "abstract" if self.record_meta.find("title") else "title"
+            self.base_metadata[key] = self._clean_output(description.get_text())
+        parent = container.get("parent_doi", "").strip()
+        if parent:
+            self.base_metadata["relatedto"] = [{"relationship": "related", "id": parent}]
+
     def _parse_contrib(self):
         if self.record_meta.find("contributors"):
             contribs_section = self.record_meta.find("contributors").extract()
             contribs_raw = contribs_section.find_all("person_name")
+        elif self.record_type == "dissertation":
+            # Older Unixref records put the author directly inside dissertation.
+            contribs_raw = self.record_meta.find_all("person_name", recursive=False)
         else:
             contribs_raw = []
 
@@ -432,6 +481,8 @@ class CrossrefParser(BaseBeautifulSoupParser):
         except AttributeError as err:
             raise NotCrossrefXMLException(err)
 
+        self.base_metadata = {}
+        self.record_meta = None
         type_found = False
         self.record_type = None
         if self.input_metadata.find("journal"):
@@ -513,9 +564,23 @@ class CrossrefParser(BaseBeautifulSoupParser):
                 else:
                     self.record_meta = None
 
+        for kind in ("dissertation", "sa_component"):
+            container = self.input_metadata.find(kind, recursive=False)
+            if container:
+                if type_found:
+                    raise WrongSchemaException("Too many document types found in CrossRef record")
+                type_found = True
+                self.record_type = kind
+                if kind == "dissertation":
+                    self.record_meta = container
+                    self._parse_dissertation()
+                else:
+                    self._parse_component(container)
+
         if not type_found:
             raise WrongSchemaException(
-                "Didn't find allowed document type (article, conference, book, posted_content) in CrossRef record"
+                "Didn't find allowed document type (article, conference, book, posted_content, "
+                "dissertation, sa_component) in CrossRef record"
             )
         elif not self.record_meta:
             raise WrongSchemaException(
@@ -546,5 +611,11 @@ class CrossrefParser(BaseBeautifulSoupParser):
         self.base_metadata = self._entity_convert(self.base_metadata)
 
         output = self.format(self.base_metadata, format="OtherXML")
+
+        if self.record_type in ("sa_component", "dissertation"):
+            # The ADS schema requires these objects even when Unixref supplies
+            # no publication date or title. Do not invent values from the deposit.
+            for key in ("title", "publication", "pubDate"):
+                output.setdefault(key, {})
 
         return output
