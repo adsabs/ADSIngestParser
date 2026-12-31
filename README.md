@@ -25,6 +25,20 @@ parsed = parser.parse(input_data)
 ```
 
 
+## Crossref records
+
+`CrossrefParser.parse()` accepts one Unixref record at a time. In addition to
+journals, conference papers, books and posted content, it accepts these records.
+
+- A `dissertation` can supply the author directly or inside `contributors`.
+  The approval date is recorded in `pubDate.otherDate`, and the awarding
+  institution is recorded as the publisher. Recognised doctoral and master's
+  degrees map to `phdthesis` and `mastersthesis`. Other degrees use `misc`.
+- A stand-alone `sa_component` is a separate `misc` record with its own DOI
+  and resource URL. An explicit `parent_doi` is kept in `relatedTo`.
+  The description supplies a missing title. Split lists containing multiple
+  components before parsing them. Missing publication dates stay empty.
+
 ## Installation
 
 Install this via pip (or your favourite package manager):
