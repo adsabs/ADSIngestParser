@@ -108,6 +108,14 @@
       "awardnumber": "12171258"
     },
     {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "http://dx.doi.org/10.13039/501100001809"
+      },
+      "agencyname": "National Natural Science Foundation of China",
+      "awardnumber": "12171001"
+    },
+    {
       "agencyname": "Support Program for Outstanding Young Talents in Universities of Anhui Province",
       "awardnumber": "gxyqZD2022007"
     }

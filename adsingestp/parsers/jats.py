@@ -1311,17 +1311,19 @@ class JATSParser(BaseBeautifulSoupParser):
                 else:
                     idschema = None
                     idvalue = None
-                award_id_tag = ag.find("award-id")
-                if award_id_tag:
-                    award_id = award_id_tag.get_text()
-                else:
-                    award_id = None
+                award_ids = OrderedSet()
+                for tag in ag.find_all("award-id"):
+                    award_id = tag.get_text().strip()
+                    if award_id:
+                        award_ids.add(award_id)
 
                 # without institution-wrap
                 if not institution:
                     funding_source = ag.find("funding-source")
                     if funding_source:
-                        named_content = funding_source.find("named-content")
+                        named_content = funding_source.find(
+                            "named-content", {"content-type": "funder-id"}
+                        ) or funding_source.find("named-content")
                         if named_content:
                             idvalue = named_content.get_text()
                             if "doi" in idvalue:
@@ -1338,9 +1340,10 @@ class JATSParser(BaseBeautifulSoupParser):
                         funder.setdefault("agencyid", {}).setdefault("idschema", idschema)
                     if idvalue:
                         funder.setdefault("agencyid", {}).setdefault("idvalue", idvalue)
-                if award_id:
-                    funder.setdefault("awardnumber", award_id)
-                if funder:
+                if award_ids:
+                    for award_id in award_ids:
+                        funding.append({**funder, "awardnumber": award_id})
+                elif funder:
                     funding.append(funder)
                 ag.decompose()
             fg.decompose()

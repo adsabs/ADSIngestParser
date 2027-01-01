@@ -723,6 +723,46 @@
       },
       "agencyname": "Schweizerischer Nationalfonds zur F\u00f6rderung der Wissenschaftlichen Forschung (Swiss National Science Foundation)",
       "awardnumber": "SNSF 10003598"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "https://doi.org/10.13039/501100001711"
+      },
+      "agencyname": "Schweizerischer Nationalfonds zur F\u00f6rderung der Wissenschaftlichen Forschung (Swiss National Science Foundation)",
+      "awardnumber": "PZ00P3-167826"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "https://doi.org/10.13039/501100001711"
+      },
+      "agencyname": "Schweizerischer Nationalfonds zur F\u00f6rderung der Wissenschaftlichen Forschung (Swiss National Science Foundation)",
+      "awardnumber": "32003B-212559"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "https://doi.org/10.13039/501100001711"
+      },
+      "agencyname": "Schweizerischer Nationalfonds zur F\u00f6rderung der Wissenschaftlichen Forschung (Swiss National Science Foundation)",
+      "awardnumber": "SNSF 316030_183501"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "https://doi.org/10.13039/501100001711"
+      },
+      "agencyname": "Schweizerischer Nationalfonds zur F\u00f6rderung der Wissenschaftlichen Forschung (Swiss National Science Foundation)",
+      "awardnumber": "TMSGI3_211235"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "https://doi.org/10.13039/501100001711"
+      },
+      "agencyname": "Schweizerischer Nationalfonds zur F\u00f6rderung der Wissenschaftlichen Forschung (Swiss National Science Foundation)",
+      "awardnumber": "PCEFP3_187018"
     }
   ],
   "keywords": [

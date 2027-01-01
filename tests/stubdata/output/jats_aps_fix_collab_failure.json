@@ -21072,6 +21072,14 @@
       },
       "agencyname": "Research Council of Finland",
       "awardnumber": "346327"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100002341"
+      },
+      "agencyname": "Research Council of Finland",
+      "awardnumber": "346328"
     }
   ],
   "keywords": [

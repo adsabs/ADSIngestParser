@@ -257,6 +257,12 @@
     },
     {
       "agencyid": {
+        "idvalue": "Czech Science Foundation"
+      },
+      "awardnumber": "19-18647S"
+    },
+    {
+      "agencyid": {
         "idvalue": "European Union\u2019s Framework Programme for Research and Innovation Horizon 2020"
       },
       "awardnumber": "823734"
