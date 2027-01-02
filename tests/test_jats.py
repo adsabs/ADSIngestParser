@@ -19,6 +19,36 @@ class TestJATS(unittest.TestCase):
         self.outputdir = os.path.join(stubdata_dir, "output")
         self.maxDiff = None
 
+    def test_multiple_award_ids(self):
+        xml = (
+            b"<article><front><journal-meta/><article-meta><funding-group>"
+            b"<award-group><funding-source>"
+            b'<named-content content-type="funder-name">'
+            b"Australian Research Council</named-content>"
+            b'<named-content content-type="funder-id">'
+            b"https://doi.org/10.13039/501100000923</named-content>"
+            b"</funding-source>"
+            b"<award-id>DP230102280</award-id>"
+            b"<award-id>DP250101526</award-id>"
+            b"<award-id>FL220100020</award-id></award-group>"
+            b"<award-group><funding-source>Other funder</funding-source></award-group>"
+            b"</funding-group></article-meta></front></article>"
+        )
+        parsed = jats.JATSParser().parse(xml)
+        funder = {
+            "agencyname": "Australian Research Council",
+            "agencyid": {"idschema": "doi", "idvalue": "https://doi.org/10.13039/501100000923"},
+        }
+        self.assertEqual(
+            parsed["funding"],
+            [
+                {**funder, "awardnumber": "DP230102280"},
+                {**funder, "awardnumber": "DP250101526"},
+                {**funder, "awardnumber": "FL220100020"},
+                {"agencyname": "Other funder"},
+            ],
+        )
+
     def test_jats(self):
         filenames = [
             "jats_edp_jnwpu_40_96",

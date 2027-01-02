@@ -183,6 +183,14 @@
       "awardnumber": "21971205"
     },
     {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "https://doi.org/10.13039/501100001809"
+      },
+      "agencyname": "National Natural Science Foundation of China (National Science Foundation of China)",
+      "awardnumber": "22271231"
+    },
+    {
       "agencyname": "Natural Science Basic Research Plan for Distinguished Young Scholars in Shaanxi Province of China (2022JC-08)"
     },
     {

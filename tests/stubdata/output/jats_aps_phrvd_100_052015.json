@@ -5866,14 +5866,74 @@
     {
       "agencyid": {
         "idschema": "doi",
+        "idvalue": "10.13039/501100001809"
+      },
+      "agencyname": "National Natural Science Foundation of China",
+      "awardnumber": "11635010"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100001809"
+      },
+      "agencyname": "National Natural Science Foundation of China",
+      "awardnumber": "11675184"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100001809"
+      },
+      "agencyname": "National Natural Science Foundation of China",
+      "awardnumber": "11735014"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100001809"
+      },
+      "agencyname": "National Natural Science Foundation of China",
+      "awardnumber": "11835012"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
         "idvalue": "10.13039/501100002367"
       },
       "agencyname": "Chinese Academy of Sciences",
       "awardnumber": "U1532257"
     },
     {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100002367"
+      },
+      "agencyname": "Chinese Academy of Sciences",
+      "awardnumber": "U1532258"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100002367"
+      },
+      "agencyname": "Chinese Academy of Sciences",
+      "awardnumber": "U1732263"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100002367"
+      },
+      "agencyname": "Chinese Academy of Sciences",
+      "awardnumber": "U1832207"
+    },
+    {
       "agencyname": "CAS Key Research Program of Frontier Sciences",
       "awardnumber": "QYZDJ-SSW-SLH003"
+    },
+    {
+      "agencyname": "CAS Key Research Program of Frontier Sciences",
+      "awardnumber": "QYZDJ-SSW-SLH040"
     },
     {
       "agencyname": "100 Talents Program of CAS"
@@ -5891,6 +5951,14 @@
       },
       "agencyname": "Deutsche Forschungsgemeinschaft",
       "awardnumber": "CRC 1044"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/501100001659"
+      },
+      "agencyname": "Deutsche Forschungsgemeinschaft",
+      "awardnumber": "FOR 2359"
     },
     {
       "agencyid": {
@@ -5944,6 +6012,22 @@
       },
       "agencyname": "U.S. Department of Energy",
       "awardnumber": "DE-FG02-05ER41374"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/100000015"
+      },
+      "agencyname": "U.S. Department of Energy",
+      "awardnumber": "DE-SC-0010118"
+    },
+    {
+      "agencyid": {
+        "idschema": "doi",
+        "idvalue": "10.13039/100000015"
+      },
+      "agencyname": "U.S. Department of Energy",
+      "awardnumber": "DE-SC-0012069"
     },
     {
       "agencyid": {
